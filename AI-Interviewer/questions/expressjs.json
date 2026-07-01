@@ -1,0 +1,83 @@
+{
+  "skill": "Express.js",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is Express.js and what role does it play in the Node.js ecosystem?",
+        "How do you initialize a basic Express.js application and start a server listening on a port?",
+        "What is middleware in Express.js, and how do you implement it?",
+        "Explain the fundamental parameters (`req`, `res`, `next`) passed to an Express middleware function.",
+        "What is the difference between `res.send()`, `res.json()`, and `res.end()`?",
+        "How do you handle dynamic route parameters (e.g., `/users/:id`) in an Express route?",
+        "How do you extract query parameters from a request URL in Express?",
+        "What is the purpose of the built-in `express.json()` and `express.urlencoded()` middleware?",
+        "How do you serve static files like images, CSS, and JavaScript using Express?",
+        "What is `express.Router` and how does it help in organizing application routes?",
+        "How do you set HTTP status codes (like 200, 404, or 500) before sending a response?",
+        "What is the purpose of the `res.redirect()` method and how do you use it?",
+        "How can you handle a basic POST request and capture the incoming form or JSON data?",
+        "What is the default error-handling middleware structure provided by Express?",
+        "How do you access request headers in an Express route handler?",
+        "What is the difference between application-level middleware and router-level middleware?",
+        "How do you set and clear cookies using the standard Express response object?",
+        "What is the purpose of the `res.render()` method, and how does it interact with template engines?",
+        "How do you handle 404 (Not Found) errors for unhandled routes in an Express application?",
+        "What is the difference between running an Express app in a development environment vs a production environment using `NODE_ENV`?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "questions": [
+        "What is the structural difference between standard middleware and error-handling middleware in Express?",
+        "How does the middleware execution chain operate under the hood, and what happens if you forget to invoke `next()`?",
+        "Explain how to gracefully handle asynchronous errors within Express route handlers using async/await prior to Express v5.",
+        "How do you configure Cross-Origin Resource Sharing (CORS) safely in an Express application?",
+        "What is the difference between cookie-based session management (`express-session`) and token-based authentication (JWT) inside an Express architecture?",
+        "How do you handle file uploads in Express using multipart/form-data libraries like `multer`?",
+        "Explain how the `app.param()` middleware mechanism works to intercept and validate route parameters.",
+        "How do you secure HTTP headers in Express using the `helmet` middleware package?",
+        "What is the difference between a sub-app mounted via `app.use('/subpath', subApp)` and standard route structuring?",
+        "How do you implement route-level rate limiting in an Express API to mitigate Brute-Force and DDoS attacks?",
+        "Explain the internal mechanics of route matching configurations in Express, including regular expressions and wildcard routes.",
+        "How do you centralize and structure application configurations, environmental variables, and boot scripts cleanly?",
+        "What are the best practices for building a structured MVC (Model-View-Controller) architecture inside an Express app?",
+        "How do you configure a global payload size restriction to prevent large, malicious payload attacks via JSON parsing?",
+        "Explain how to implement input validation and sanitization using middleware frameworks like `express-validator`.",
+        "What is the purpose of the `res.locals` object, and how is it used to share contextual state across sequential middleware?",
+        "How do you manage database connection pooling (e.g., MongoDB, PostgreSQL) globally across an Express application lifecycle?",
+        "What is the function of reverse proxies (like Nginx) when deployed in front of an Express application, and how do you handle `trust proxy` settings?",
+        "How do you integrate automated unit and integration testing frameworks (like Jest and Supertest) with an Express server?",
+        "Explain how to compress HTTP response payloads using compression middleware to optimize network throughput."
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "questions": [
+        "Explain the internal mechanics of the Express routing engine, highlighting how the router stack, layer objects, and dispatch cycles execute under the hood.",
+        "Detail the operational workflow and architectural updates introduced in modern Express versions (v5+), focusing on native Promise rejection handling in routes.",
+        "How do Node.js Event Loop blockages impact Express request handling throughput, and how do you design unblocking off-heap or worker thread patterns?",
+        "Explain the architectural differences, latency variations, and session synchronization logic when scaling Express horizontally across clustered processes via the `cluster` module vs a Redis-backed sticky session proxy setup.",
+        "How does the Express runtime pipeline behave regarding memory management, and how do you diagnose memory leaks arising from unresolved request scopes, long-running arrays, or unclosed streams?",
+        "What is the exact behavior of HTTP streaming and chunked transfer encoding implementations in Express using `res.write()` and piping Node streams directly to responses?",
+        "Detail how to securely implement a custom Token Bucket or Leaky Bucket middleware algorithm from scratch without relying on external packages like `express-rate-limit`.",
+        "What is the structural process for building a custom template engine wrapper compatible with the `app.engine()` Express lifecycle rendering hooks?",
+        "Explain how the dynamic class context or asynchronous hooks (`AsyncLocalStorage`) can be utilized within Express middleware to manage multi-tenant database routing or trace IDs without explicit prop drilling.",
+        "How do you orchestrate complex, non-blocking asynchronous streaming architectures inside Express while seamlessly handling premature client disconnections (`req.on('close')`) to prevent resource orphan leaks?",
+        "Explain the strict security hardening principles required for an Enterprise-grade Express API, including CSRF tokens, advanced CORS white-listing, HSTS, and NoSQL/SQL injection prevention layers.",
+        "How does Type Safety transform an Express architecture when transitioning to strict TypeScript setups, specifically regarding Request/Response body typing overrides and custom global declaration merging?",
+        "What are microservice orchestration paradigms inside Express, and how do you decouple route handling logic to interface seamlessly with message brokers like RabbitMQ or Apache Kafka?",
+        "Explain the low-level data transformation, header manipulation, and event emission lifecycle differences between standard REST route handlers and real-time WebSockets integration (via `ws` or `socket.io`) sharing the same HTTP server instance.",
+        "How do Virtual/Cloud-native scaling constraints (like serverless cold starts in AWS Lambda or container termination signals in Kubernetes) alter how you handle the server initialization, shutdown sequences, and database connections in Express?",
+        "Explain how the execution context of error-handling middleware works under the hood when utilizing deep nested routers, and how to safely avoid unhandled exceptions that crash the entire V8 Node process.",
+        "Detail how the V8 engine optimizes Express route methods at runtime using inline caches, and how to write highly predictable controller shapes to assist the compiler's optimization passes.",
+        "What is the purpose of the Node.js `domain` module historically vs modern diagnostic tracing (`diagnostics_channel`), and how do you implement structured APM tracking across asynchronous Express middleware spans?",
+        "Explain how a dynamic decorator pattern or metadata reflection API (`reflect-metadata`) can be implemented under the hood to power custom Enterprise routing frameworks on top of Express.",
+        "How do you profile high-throughput Express applications to isolate CPU bottlenecks, event loop delay metrics, and I/O wait times under heavy load conditions using tools like Clinic.js, flame graphs, and Chrome DevTools?"
+      ]
+    }
+  ]
+}

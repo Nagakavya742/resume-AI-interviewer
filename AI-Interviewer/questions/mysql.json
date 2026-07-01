@@ -1,0 +1,83 @@
+{
+  "skill": "MySQL",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is MySQL and what type of database management system is it?",
+        "What is the default port number used by a standard MySQL server configuration?",
+        "Explain the difference between the `SHOW DATABASES;` and `USE database_name;` commands.",
+        "What is the purpose of the `AUTO_INCREMENT` attribute in MySQL?",
+        "How do you view the structure or column definitions of a table in MySQL?",
+        "What is the difference between `CHAR` and `VARCHAR` data types in MySQL?",
+        "How do you limit the number of rows returned by a query in MySQL?",
+        "What is the function of the `NOW()` and `CURDATE()` functions?",
+        "How do you rename an existing table using MySQL syntax?",
+        "What is the purpose of the `CONCAT()` function in MySQL?",
+        "How do you comment out a line or block of code in a MySQL script?",
+        "What is the difference between `IS NULL` and `= NULL` in a filtering condition?",
+        "What does the `LIKE` operator do, and what do the `%` and `_` wildcards signify?",
+        "How do you insert multiple rows into a table using a single `INSERT` statement?",
+        "What is the purpose of the `IFNULL()` and `COALESCE()` functions?",
+        "How do you change the structural data type of an existing column using `ALTER TABLE`?",
+        "What is the default sorting order of the `ORDER BY` clause if no keyword is specified?",
+        "What is the purpose of the `ENUM` data type in MySQL?",
+        "How do you safely update a specific row without accidentally modifying the entire table?",
+        "What is a MySQL storage engine? Name the two most common built-in engines."
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "question": [
+        "What are the structural and transactional differences between the `InnoDB` and `MyISAM` storage engines?",
+        "Explain how the `LIMIT` clause with an offset parameter (e.g., `LIMIT 10, 20`) handles pagination and its performance impact.",
+        "What is the difference between a `LEFT JOIN` and a `RIGHT JOIN` in MySQL, and how does the optimizer handle them?",
+        "Explain the concept of an EXPLAIN plan (`EXPLAIN SELECT...`) and how it helps identify poorly optimized queries.",
+        "What is the difference between `UNION` and `UNION ALL` in terms of duplicate handling and performance?",
+        "How does MySQL handle indexing? Explain the concept of a composite index and the Leftmost Prefix Rule.",
+        "What is the purpose of the `ON DUPLICATE KEY UPDATE` clause in an `INSERT` statement?",
+        "Explain the functionality of the `GROUP_CONCAT()` function and provide a practical use case.",
+        "What are MySQL views, and what limitations prevent a view from being updatable?",
+        "Explain the use of Window Functions like `ROW_NUMBER()`, `RANK()`, and `DENSE_RANK()` introduced in MySQL 8.0.",
+        "What is the difference between a spatial index and a standard B-tree index in MySQL?",
+        "How do you configure and safely drop a Foreign Key constraint without dropping the associated table?",
+        "What is the purpose of Common Table Expressions (CTEs) via the `WITH` clause, and how do recursive CTEs work?",
+        "Explain how the `JSON` data type works in MySQL and how to query embedded values using the `->` operator.",
+        "What is the difference between user-defined variables (e.g., `@var`) and local variables (e.g., `DECLARE var`) in MySQL stored programs?",
+        "Explain the functionality of the `BLOB` and `TEXT` data types, and why they are stored off-page.",
+        "What is a virtual column (or generated column) in MySQL, and what is the difference between `STORED` and `VIRTUAL`?",
+        "How does MySQL implement Full-Text Search (FTS), and what are the operational modes available?",
+        "Explain how the MySQL query cache behaved in older versions and why it was completely deprecated in MySQL 8.0.",
+        "What is a SAVEPOINT in MySQL transaction control, and how does it differ from a global ROLLBACK?"
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "question": [
+        "Detail the architecture of the MySQL InnoDB buffer pool, explaining the LRU eviction algorithm and the役割 of dirty pages.",
+        "Explain the difference between the Redo Log, Undo Log, and Binary Log (Binlog) in InnoDB regarding durability, crash recovery, and replication.",
+        "How does MySQL InnoDB handle locking? Explain Shared/Exclusive locks, Intent locks, and Record vs Gap vs Next-Key locking mechanisms.",
+        "Describe the internal execution phase optimization techniques of the MySQL cost-based optimizer, such as index dive vs index statistics.",
+        "Explain Multi-Version Concurrency Control (MVCC) in InnoDB and how it constructs read views to support Repeatable Read without locking rows.",
+        "What is the Phantom Read problem, and how does InnoDB specifically eliminate it under the Repeatable Read isolation level?",
+        "Detail the structural performance limitations of using deep offsets (`LIMIT 100000, 10`) and how to optimize it using late row lookups or keyset pagination.",
+        "Explain the internal storage structure of InnoDB tables, detailing B+ Tree leaf node layout, page sizing, and segment allocation.",
+        "How does MySQL replication work? Explain the operational and consistency differences between Asynchronous, Semi-Synchronous, and Group Replication (MGR).",
+        "What is the difference between Statement-Based Replication (SBR), Row-Based Replication (RBR), and Mixed-Based Replication (MBR) formats?",
+        "Explain the 'Doublewrite Buffer' mechanism in InnoDB and how it prevents data corruption caused by partial page writes.",
+        "How does MySQL handle deadlock detection and resolution internally, and what metrics determine which transaction is chosen as the victim?",
+        "Explain the concept of Adaptive Hash Indexes (AHI) in InnoDB and how the engine dynamically monitors index search patterns to construct them.",
+        "What is index condition pushdown (ICP) optimization in MySQL, and how does it minimize data access overhead between the storage engine and execution server?",
+        "How do you identify and resolve metadata lock (MDL) contentions when running `ALTER TABLE` schemas on high-throughput database setups?",
+        "Explain how MySQL handles table partitioning (Range, List, Hash, Key) and the architectural constraints it imposes on global primary keys.",
+        "What is the purpose of the Change Buffer in InnoDB, and how does it optimize asynchronous, non-unique secondary index modifications?",
+        "Explain how online DDL operations in modern MySQL versions update schema structures without locking out concurrent DML transactions.",
+        "How does the TLS/SSL handshake layer affect query execution latency in a clustered distributed MySQL environment, and how do you optimize persistent session multiplexing?",
+        "Explain the mechanical performance differences in transactional lock management between pessimistic locking via `SELECT ... FOR UPDATE` and optimistic locking templates using version increments."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "skill": "React",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is React and how does it differ from traditional vanilla JavaScript development?",
+        "What is JSX, and is it strictly required to write a React application?",
+        "Explain the structural difference between a Functional Component and a Class Component.",
+        "What are React Hooks, and why were they introduced to replace lifecycle methods?",
+        "What is the purpose of the `useState` hook, and how do you initialize state?",
+        "What are `props` in React, and how do they differ fundamentally from `state`?",
+        "Why can you not update React state directly (e.g., `state.count = 1`)?",
+        "What is the purpose of the virtual DOM, and how does React keep it in sync with the real DOM?",
+        "What is the function of the `useEffect` hook, and when does its cleanup function execute?",
+        "Why do you need to pass a unique `key` prop when rendering a list of elements?",
+        "What is a Single Page Application (SPA), and how does React support building them?",
+        "What is the purpose of the `fragment` tag (`<>...</>`) in React layouts?",
+        "How do you handle native user events (like button clicks or input shifts) in React?",
+        "What are controlled components versus uncontrolled components in React forms?",
+        "What does 'conditional rendering' mean, and what operators are commonly used for it?",
+        "What is the purpose of the `StrictMode` wrapper component in a React application?",
+        "How do you import and export components using standard ES6 module syntax in React?",
+        "What is props drilling, and why is it generally considered an architectural bottleneck?",
+        "What is the role of `ReactDOM.createRoot` in a modern React application bootstrapping process?",
+        "How do you inject dynamic inline CSS styles into a JSX element?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "questions": [
+        "Explain the React component lifecycle phases: Mounting, Updating, and Unmounting.",
+        "How does the dependency array in `useEffect` control its execution frequency? Explain the impact of empty vs missing arrays.",
+        "What is the `useContext` hook, and how does the Context API resolve props drilling?",
+        "Explain the optimization differences between `useMemo` and `useCallback`. When should you *not* use them?",
+        "What is the purpose of the `useRef` hook, and how does it maintain persistent data without triggering a re-render?",
+        "What is the difference between `useEffect` and `useLayoutEffect` regarding browser paint timing?",
+        "How do you implement a custom React Hook to encapsulate reusable stateful logic?",
+        "What are Higher-Order Components (HOCs), and how do they compare structurally with Custom Hooks?",
+        "Explain the concept of 'Lifting State Up' in React with an architectural use case.",
+        "What is the purpose of the `useReducer` hook, and when is it preferred over a series of `useState` hooks?",
+        "How does React handle event pooling and synthetic events across different browser clients?",
+        "What are React Portals, and when would you utilize them to render components outside the parent DOM tree?",
+        "Explain the purpose of code-splitting via `React.lazy` and how it couples with the `Suspense` wrapper.",
+        "What are Error Boundaries in React, and which component lifecycle methods must they implement?",
+        "What is the difference between a shadow DOM and React's virtual DOM structure?",
+        "How do you prevent a child component from re-rendering when its parent re-renders using `React.memo`?",
+        "Explain the internal behavior of batching state updates in React 18+.",
+        "What is the difference between client-side routing (e.g., React Router) and traditional server-side navigation routes?",
+        "How do you cleanly manage component cleanup behaviors when dealing with asynchronous API requests inside `useEffect`?",
+        "Explain how the `useId` hook generates stable, unique identifiers for accessibility compliance across client-server hydration loops."
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "questions": [
+        "Detail the structural architecture of React Fiber, explaining how its incremental rendering model breaks down reconciliation work into interruptible units.",
+        "Explain the multi-phase execution difference between the Render phase and the Commit phase inside the Fiber reconciliation engine.",
+        "How do the concurrent rendering hooks `useTransition` and `useDeferredValue` manage priority queues to keep application layouts responsive during expensive states?",
+        "Detail the operational hydration mechanics of React Server Components (RSC) vs traditional Client-Side Rendering (CSR) with hydration frameworks.",
+        "Explain the structural security implications of using `dangerouslySetInnerHTML`, and how to prevent Cross-Site Scripting (XSS) vectors at the framework level.",
+        "How does the browser engine schedule microtask frames when React executes synchronous rendering versus concurrent scheduling priorities managed via the Scheduler package?",
+        "Explain the precise synchronization differences between the native state preservation rules of `useSyncExternalStore` and standard `useEffect` subscriptions when binding external data stores.",
+        "Detail how the compiler optimization profile shifts when utilizing the modern React Compiler (React Forge/React Cherry) to auto-memoize structural dependency matrices.",
+        "How do you debug complex memory leaks caused by stale closures trapped inside old layout references inside high-frequency event handler hooks?",
+        "Explain the internal mechanics of how React tracks Hook execution orders under the hood using linked lists inside Fiber nodes, and why rules of hooks are structurally rigid.",
+        "Detail how the architectural framework of Server-Side Rendering (SSR) handles progressive hydration states when utilizing selective streaming capabilities via Suspense.",
+        "What are the precise performance, memory, and cache-locality implications of deep object nesting configurations when evaluating Diffing Algorithms on React virtual trees?",
+        "Explain how the `useImperativeHandle` hook alters child component instance properties exposed to parent components via `forwardRef` frameworks.",
+        "How does React manage the scheduling of lane priorities (Lanes API) to balance high-priority user interaction frames against low-priority background data refetches?",
+        "Detail how structural element identity tracking shifts when passing inline dynamic object configurations directly into custom Context Providers inside highly populated node trees.",
+        "Explain how to construct a custom micro-frontend architecture using module federation while sharing a singleton instance of the React runtime context state safely.",
+        "How does the reconciliation engine execute node swaps when a structural node change alters an element's HTML tag type midway through a component update tree?",
+        "Explain the precise performance evaluation algorithms and memory layouts behind high-throughput state machines optimized using custom web worker threads coupled with React layout boundaries.",
+        "How do you explicitly profile rendering flame graphs to isolate layout thrashing bottlenecks caused by frequent component generation patterns or un-memoized selector hooks?",
+        "Detail how the compilation transformations of React modern JSX runtimes (`react/jsx-runtime`) eliminate the structural requirement of importing React explicitly inside scope layouts."
+      ]
+    }
+  ]
+}

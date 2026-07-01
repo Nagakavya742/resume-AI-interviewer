@@ -1,0 +1,83 @@
+{
+  "skill": "Computer Networks",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is a computer network and what are its primary objectives?",
+        "What is the difference between a LAN, MAN, and WAN?",
+        "Explain the purpose of an IP address and how it differs from a MAC address.",
+        "What are the seven layers of the OSI model?",
+        "What is the difference between TCP and UDP protocols?",
+        "What is the function of a router in a network?",
+        "What does DNS stand for and what is its primary responsibility?",
+        "What is the purpose of the ping command?",
+        "Explain the difference between a hub and a switch.",
+        "What are the standard ports used for HTTP and HTTPS?",
+        "What is a subnet mask and why is it used?",
+        "What is the difference between IPv4 and IPv6?",
+        "What is the purpose of a default gateway?",
+        "What is DHCP and how does it benefit a network?",
+        "What does the term 'Latency' mean in networking?",
+        "What is the difference between half-duplex and full-duplex communication?",
+        "What is a firewall and what is its role in network security?",
+        "What is the purpose of the loopback address (127.0.0.1)?",
+        "What is the difference between unicast, multicast, and broadcast?",
+        "What is an RJ-45 connector and where is it commonly used?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "question": [
+        "Explain the TCP three-way handshake process used to establish a connection.",
+        "How does CIDR (Classless Inter-Domain Routing) optimize IP address assignment compared to classful addressing?",
+        "What is the difference between a proxy server and a Reverse Proxy?",
+        "Explain how the ARP (Address Resolution Protocol) works under the hood.",
+        "What is Network Address Translation (NAT) and why is it essential for IPv4 survival?",
+        "Compare distance-vector routing protocols (like RIP) with link-state routing protocols (like OSPF).",
+        "What is the purpose of the Time-to-Live (TTL) field in an IP header?",
+        "Explain the difference between persistent and non-persistent HTTP connections.",
+        "What is VLAN (Virtual Local Area Network) tagging and how does IEEE 802.1Q implement it?",
+        "How does the CSMA/CD protocol handle data collisions on an Ethernet network?",
+        "What are the differences between symmetric and asymmetric encryption in SSL/TLS handshakes?",
+        "Explain the concept of 'Sliding Window' error and flow control in TCP.",
+        "What is ICMP (Internet Control Message Protocol) and which diagnostic tools rely on it?",
+        "How do Link Aggregation (LAG) and LACP improve network redundancy and bandwidth?",
+        "What is the difference between interior gateway protocols (IGP) and exterior gateway protocols (EGP)?",
+        "Explain the functionality and purpose of a Sticky Session in network load balancing.",
+        "What is the purpose of the Spanning Tree Protocol (STP) in switched networks?",
+        "How does a Content Delivery Network (CDN) reduce latency for end users?",
+        "What is the difference between Flow Control and Congestion Control in TCP?",
+        "Explain how the traceroute (or tracert) utility discovers the path taken by a packet."
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "question": [
+        "Detail the TCP congestion control mechanisms: Slow Start, Congestion Avoidance, Fast Retransmit, and Fast Recovery.",
+        "Explain BGP (Border Gateway Protocol) path attributes and how the path selection algorithm resolves routing loops.",
+        "How does HTTP/2 multiplexing work compared to HTTP/1.1 head-of-line blocking, and how does HTTP/3 address this via QUIC over UDP?",
+        "Describe the architectural difference between Overlay and Underlay networks in Software-Defined Networking (SDN).",
+        "What is the Count-to-Infinity problem in routing protocols, and how do split horizon and poison reverse mitigate it?",
+        "Explain the TLS 1.3 handshake sequence and how it achieves a 1-RTT or 0-RTT connection setup compared to TLS 1.2.",
+        "How does DNSSEC provide cryptographic security to the global DNS hierarchy without encrypting the queries?",
+        "Explain the C3 Linearization equivalent or underlying logic of Anycast routing and how it handles high availability and DDoS mitigation.",
+        "What is the difference between SR-IOV (Single Root I/O Virtualization) and DPDK (Data Plane Development Kit) in high-performance virtualized networking?",
+        "Detail the packet encapsulation and decapsulation lifecycle as a packet travels from a VXLAN tunnel endpoint (VTEP) to another.",
+        "How do TCP SYN flood attacks exploit the TCP state machine, and how do SYN cookies defend against them without consuming server resources?",
+        "Explain the mechanics of Selective Acknowledgement (SACK) in TCP and how it handles multiple dropped packets in a single window.",
+        "What is Path MTU Discovery (PMTUD), how does it use ICMP, and what breaks when a network filters 'ICMP Fragmentation Needed' messages?",
+        "Describe how Explicit Congestion Notification (ECN) operates at the IP and TCP layers to prevent packet drops.",
+        "Explain the concept of Bufferbloat, its impact on real-time traffic, and how Active Queue Management (AQM) algorithms like CoDel resolve it.",
+        "How do Segment Routing (SR-MPLS / SRv6) architectures eliminate the need for running separate label distribution protocols like LDP and RSVP-TE?",
+        "Explain the difference between a Stateful and a Stateless firewall at the structural and state table level.",
+        "How does the QUIC protocol handle connection migration smoothly when a client changes its IP address (e.g., switching from Wi-Fi to Cellular)?",
+        "What is Kerberos authentication protocol, and how does the Ticket Granting Service (TGS) eliminate the exposure of user passwords over the network?",
+        "Explain how the Diffie-Hellman Ephemeral (DHE) key exchange guarantees Perfect Forward Secrecy (PFS) in network transport security."
+      ]
+    }
+  ]
+}

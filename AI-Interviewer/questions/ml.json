@@ -1,0 +1,83 @@
+{
+  "skill": "Machine Learning",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is Machine Learning, and how does it differ from traditional rule-based programming?",
+        "What is the difference between Supervised Learning, Unsupervised Learning, and Reinforcement Learning?",
+        "Explain the concepts of 'features' and 'labels' in a machine learning dataset.",
+        "What is the difference between Classification and Regression tasks?",
+        "What are overfitting and underfitting, and how can you visually identify them on a training plot?",
+        "What is the purpose of splitting a dataset into Training, Validation, and Test sets?",
+        "Explain the difference between a model's parameters and its hyperparameters.",
+        "What is Linear Regression, and what cost function does it typically minimize?",
+        "How does Logistic Regression work, and why is the Sigmoid function used in it?",
+        "What is a Confusion Matrix, and what are True Positives, False Positives, True Negatives, and False Negatives?",
+        "Define Precision, Recall, and F1-Score using the components of a confusion matrix.",
+        "What is the difference between Mean Squared Error (MSE) and Mean Absolute Error (MAE)?",
+        "What is a Decision Tree, and how does it make splits at a high level?",
+        "What is the purpose of normalization and standardization during data preprocessing?",
+        "What are missing values, and what are a few basic ways to impute them in a dataset?",
+        "What is the K-Nearest Neighbors (KNN) algorithm, and how does the choice of 'K' affect its boundary?",
+        "What is the role of an activation function in a neural network?",
+        "What is Gradient Descent, and what is the significance of the learning rate?",
+        "What is the difference between a batch, an epoch, and an iteration in model training?",
+        "What is the purpose of the K-Means clustering algorithm, and how do you choose the number of clusters?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "questions": [
+        "What is the Bias-Variance tradeoff, and how do changing model complexities mathematically shift these two errors?",
+        "Explain the structural difference between Bagging and Boosting ensemble methods, using Random Forest and XGBoost as examples.",
+        "How do Information Gain, Gini Impurity, and Entropy calculate optimal split nodes in Decision Trees?",
+        "What is the difference between L1 (Lasso) and L2 (Ridge) regularization in terms of cost function penalties and feature selection?",
+        "How does a Support Vector Machine (SVM) maximize margin space, and what is the function of the Kernel Trick?",
+        "Explain the internal mechanics of Principal Component Analysis (PCA) and how it achieves dimensionality reduction via eigenvectors.",
+        "What is the structural performance limitation of the ROC-AUC score versus the Precision-Recall AUC score on highly imbalanced datasets?",
+        "Explain how Gradient Descent optimization variations (like Stochastic GD, Mini-batch GD, Adam, and RMSprop) alter convergence momentum.",
+        "What is Cross-Validation (e.g., Stratified K-Fold), and why is it preferred over a simple train-test split for small datasets?",
+        "How do you handle severe class imbalance at the data layer (SMOTE, down-sampling) versus the algorithmic layer (class weights, focal loss)?",
+        "Explain the concept of Multi-Collinearity in linear models, how it impacts coefficient stability, and how to detect it using VIF.",
+        "What is the purpose of One-Hot Encoding versus Target Encoding for categorical variables, and what are the specific overfitting risks?",
+        "What is the 'Curse of Dimensionality', and how does it affect distance-based algorithms like KNN and K-Means?",
+        "Explain how Hyperparameter Optimization works under the hood. Differentiate between Grid Search, Random Search, and Bayesian Optimization.",
+        "What is the structural difference between a Feedforward Neural Network, a Convolutional Neural Network (CNN), and a Recurrent Neural Network (RNN)?",
+        "Explain the Vanishing and Exploding Gradient problems in deep networks, and how techniques like Xavier/He initialization mitigate them.",
+        "What is the difference between Early Stopping and Dropout regularization layers when training deep neural architectures?",
+        "How does the Silhouette Score evaluate clustering quality compared to the Elbow Method (Inertia)?",
+        "What is the purpose of a pipeline object (e.g., Scikit-Learn Pipeline), and how does it strictly prevent data leakage during preprocessing?",
+        "Explain how SHAP (Shapley Additive exPlanations) and LIME provide model-agnostic feature importance interpretations for black-box models."
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "questions": [
+        "Explain the mathematical mechanics of backpropagation through time (BPTT) in RNNs, highlighting the exact jacobian matrix constraints that cause gradient decay.",
+        "Detail the low-level operational workflow of the Self-Attention mechanism in Transformer architectures, focusing on the scaled dot-product computation of Queries, Keys, and Values at a high level.",
+        "How do the optimization properties of modern Gradient Boosting frameworks (like LightGBM's Leaf-wise growth and GOSS vs CatBoost's Symmetric Trees) minimize cache-miss overhead at a CPU level?",
+        "Explain the structural design differences, latent space distribution parameters, and objective loss formulations between Variational Autoencoders (VAEs) and Generative Adversarial Networks (GANs).",
+        "How do complex validation schemes (like Time-Series Nested Cross-Validation with rolling windows) prevent temporal data leakage and autocorrelation bias during model backtesting?",
+        "What is the operational execution overhead of computing exact Nash Equilibria in Multi-Agent Reinforcement Learning (MARL), and how do policy-gradient constraints like PPO or TRPO stabilize policy updates?",
+        "Detail how Quantization-Aware Training (QAT) and Post-Training Quantization (PTQ) map float32 weights into int8 tensors under the hood, and how it alters modern LLM inference performance.",
+        "What is Data Drift vs Concept Drift, and how do you construct an online statistical detection framework using Population Stability Index (PSI) or Page-Hinkley tests to automate model retraining loops?",
+        "Explain how Distributed Data Parallel (DDP) synchronization loops coordinate gradient averaging across multiple GPU nodes, focusing on the difference between synchronous AllReduce and asynchronous ring-AllReduce paradigms.",
+        "How do you configure a strict zero-downtime blue-green deployment strategy for high-throughput streaming models using shadow deployments and real-time inference latency budgeting?",
+        "Explain the precise mathematical convergence profiles and internal optimization penalties encountered when resolving non-convex loss surfaces using second-order optimization methods like L-BFGS vs first-order momentum models.",
+        "How does the Contrastive Loss formulation in Self-Supervised Learning systems (like SimCLR or MoCo) maximize data alignment while preventing representation collapse across negative token pairings?",
+        "What are advanced Graph Neural Network (GNN) message-passing paradigms, and how do localized spatial convolutions scale across non-Euclidean relational graphs containing millions of heterogeneous nodes?",
+        "Explain the low-level serialization differences, floating-point optimization benefits, and subgraph execution layouts when compiling PyTorch models into TorchScript, ONNX runtimes, or TensorRT engines.",
+        "How do Virtual/Cloud-native scaling constraints (such as spot-instance terminations during distributed training, or cold-start network latency in serverless Triton Inference Servers) alter production ML system architectures?",
+        "Explain how strict model fairness definitions (like Demographic Parity and Equalized Odds) can be programmatically enforced during training via adversarial debiasing or post-processing logit calibration bounds.",
+        "Detail how the Conformal Prediction framework wraps standard machine learning model outputs to provide exact, non-asymptotic distribution-free prediction intervals with mathematically guaranteed coverage properties.",
+        "What is the precise purpose of Layer Normalization vs Batch Normalization under the hood, and why does Layer Normalization achieve superior training stability inside autoregressive Large Language Models?",
+        "Explain how a dynamic Parameter Server architecture partitions massive multi-terabyte sparse embedding tables across distributed memory rings to power production-scale deep learning recommendation systems.",
+        "How do you profile high-throughput production ML pipelines to isolate memory fragmentation, CUDA kernel launch blockages, and I/O pipeline bottlenecks using advanced diagnostic tool suites like PyTorch Profiler, NVIDIA Nsight Systems, and TensorBoard?"
+      ]
+    }
+  ]
+}

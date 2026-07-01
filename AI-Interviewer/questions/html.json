@@ -1,0 +1,83 @@
+{
+  "skill": "HTML (HyperText Markup Language)",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is HTML and what is its role in web development?",
+        "What is the difference between an HTML element and an HTML tag?",
+        "What is the purpose of the `<!DOCTYPE html>` declaration?",
+        "What are the structural differences between the `<head>` and `<body>` tags?",
+        "How do you create a hyperlink in HTML, and what attribute is used to specify the URL?",
+        "What is the difference between an ordered list (`<ol>`) and an unordered list (`<ul>`)?",
+        "How do you display an image in HTML, and what are the required attributes?",
+        "What is the purpose of the `alt` attribute in an `<img>` tag?",
+        "How do you create a text input field and a submit button in an HTML form?",
+        "What are the heading tags available in HTML, and how do they differ in hierarchy?",
+        "How do you add a comment in an HTML file?",
+        "What is the purpose of the `<br>` and `<hr>` tags?",
+        "What is the difference between the `<strong>` tag and the `<b>` tag semantically?",
+        "How do you open a hyperlink in a new browser tab or window?",
+        "What is the function of the `<table>`, `<tr>`, `<td>`, and `<th>` tags?",
+        "What are HTML attributes and where are they always specified?",
+        "How do you create a dropdown selection list in an HTML form?",
+        "What is the purpose of the `<meta>` tag in the head section?",
+        "What is a block-level element versus an inline element? Give one example of each.",
+        "How do you define a structural section of a webpage using generic containers like `<div>` and `<span>`?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "question": [
+        "What is Semantic HTML? Why is it highly preferred over nesting generic `<div>` containers?",
+        "Explain the purpose and usage of HTML5 semantic tags like `<header>`, `<nav>`, `<article>`, `<section>`, and `<footer>`.",
+        "What is the difference between the `GET` and `POST` methods when submitting an HTML form?",
+        "How do the `id` and `class` attributes differ in scope and usage within a single HTML document?",
+        "What is the purpose of the `<iframe>` tag, and what security risks are associated with it?",
+        "Explain how the `<picture>` element works and how it differs from a standard `<img>` tag for responsive web design.",
+        "What are data attributes (`data-*`), and how are they useful in front-end development?",
+        "What is the difference between the `<script>`, `<script async>`, and `<script defer>` execution workflows?",
+        "How do you group related form elements together, and how do you add a caption to that group?",
+        "What is the purpose of the `srcset` attribute inside an `<img>` tag?",
+        "Explain how the `<audio>` and `<video>` elements work in HTML5 without requiring external plugins.",
+        "What is the purpose of the `<canvas>` element, and how does it differ from scalable vector graphics (`<svg>`)?",
+        "How do you associate a text label explicitly with a form input element for accessibility?",
+        "What are HTML entities, and why are they necessary for characters like `<`, `>`, and `&`?",
+        "What is the purpose of the `<progress>` and `<meter>` elements in HTML5?",
+        "How do form validation attributes like `required`, `pattern`, and `type=\"email\"` function natively in modern browsers?",
+        "What is the difference between absolute paths and relative paths when referencing internal assets?",
+        "What is the purpose of the `<dialog>` element, and how do you display it natively via JavaScript?",
+        "How does the `<details>` and `<summary>` element pair create an interactive disclosure widget without JavaScript?",
+        "What is the purpose of the `rel=\"noopener noreferrer\"` attribute configuration when using `target=\"_blank\"`?"
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "questions": [
+        "Explain how the browser constructs the Document Object Model (DOM) and the CSS Object Model (CSSOM) into a unified Render Tree.",
+        "What is the Shadow DOM, and how does it encapsulate structural elements and styles inside a Web Component?",
+        "Detail the technical rendering differences and optimization patterns between SVG paths and HTML5 Canvas pixel manipulation.",
+        "How does the browser's preload scanner function, and how can resource hints like `rel=\"preload\"`, `rel=\"prefetch\"`, and `rel=\"preconnect\"` optimize the critical rendering path?",
+        "Explain the structural security implications of Content Security Policy (CSP) meta tags in mitigating Cross-Site Scripting (XSS) attacks.",
+        "How do Web Accessibility standards (WCAG) utilize ARIA attributes (`aria-live`, `aria-expanded`, `role=\"status\"`) to manage highly dynamic DOM tree updates for screen readers?",
+        "Explain the structural and performance trade-offs of embedding asset payloads directly via Base64 Data URLs versus linking standard external network resources.",
+        "How does the browser manage microtask and macrotask execution loops when rendering layout updates relative to a `<script>` module inclusion?",
+        "Detail the operational layout and fallback loading mechanics of the `loading=\"lazy\"` attribute on images and iframes across different network speeds.",
+        "What is the HTML5 Drag and Drop API's underlying data transfer model, and how do you build a secure cross-application file drop zone?",
+        "Explain how the `<template>` and `<slot>` elements function together within custom HTML elements to defer rendering execution fragments.",
+        "How do you explicitly prevent a browser from executing an unexpected MIME type sniff using specific header-equivalent meta configurations or HTTP rules?",
+        "What are the explicit architectural differences between the structural rendering of HTML documents via standard client-side parsing versus Server-Side Rendering (SSR) hydration templates?",
+        "Explain how the HTML5 History API (`pushState`, `replaceState`, and the `popstate` event) allows Single Page Applications (SPAs) to alter routing paths without reloading.",
+        "How does the browser manage layout thrashing when JavaScript reads geometric properties immediately after modifying raw HTML structural elements?",
+        "Explain how the custom elements registry (`customElements.define`) manages lifecycle hooks (`connectedCallback`, `attributeChangedCallback`) inside an isolated HTML layout.",
+        "What is the precise behavioral change in the document scanning engine when encountering a script tag configured with `type=\"module\"`?",
+        "How do you structure an HTML form to accept multi-part binary file uploads alongside standard key-value textual data fields at the boundary stream level?",
+        "Explain how the `importance` hint attribute (`fetchpriority`) alters the network scheduling priority queue during initial document parsing operations.",
+        "How does the browser optimize memory structures when recycling old DOM tree elements that still contain active event listener pointer references?"
+      ]
+    }
+  ]
+}

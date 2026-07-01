@@ -1,0 +1,83 @@
+{
+  "skill": "Database Management Systems (DBMS)",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is a DBMS and what are its primary advantages over a traditional file system?",
+        "What is the difference between a Database and a DBMS?",
+        "What are the major components of a DBMS architecture?",
+        "What is a primary key and why is it important in a table?",
+        "Explain the difference between a primary key, a unique key, and a foreign key.",
+        "What are the ACID properties in a database transaction?",
+        "What is the difference between SQL and NoSQL databases?",
+        "What does the term 'Data Redundancy' mean, and how can it be problematic?",
+        "What is a database schema?",
+        "What are DDL (Data Definition Language) and DML (Data Manipulation Language)? Give examples.",
+        "What is the function of the `SELECT` statement in SQL?",
+        "What is a Null value in a database, and how does it differ from zero or a blank space?",
+        "What is the purpose of the `WHERE` clause in SQL queries?",
+        "What is an Entity-Relationship (ER) diagram?",
+        "What are constraints in DBMS? Name a few common ones.",
+        "What is the difference between the `DROP`, `TRUNCATE`, and `DELETE` commands?",
+        "What is a foreign key constraint and how does it maintain referential integrity?",
+        "What do the aggregate functions `SUM()`, `AVG()`, `COUNT()`, `MIN()`, and `MAX()` do?",
+        "What is the purpose of the `ORDER BY` clause?",
+        "What is data independence and what are its two types?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "question": [
+        "Explain the first three normal forms (1NF, 2NF, 3NF) in database normalization.",
+        "What is the difference between an Inner Join, Left Join, Right Join, and Full Outer Join?",
+        "What is a database index? Explain how it speeds up data retrieval and its downside.",
+        "What is the difference between a clustered index and a non-clustered index?",
+        "Explain the purpose of the `GROUP BY` clause and how it differs from the `HAVING` clause.",
+        "What is a database view, and what are the advantages of using inline or materialized views?",
+        "Explain the concept of transaction isolation levels (Read Uncommitted, Read Committed, Repeatable Read, Serializable).",
+        "What are the anomalies that can occur if a database is not normalized? (Insertion, Deletion, Update).",
+        "What is a stored procedure, and how does it differ from a user-defined function?",
+        "Explain the difference between Boyce-Codd Normal Form (BCNF) and Third Normal Form (3NF).",
+        "What is a database trigger, and what are its typical use cases?",
+        "What is a subquery? Differentiate between a correlated and non-correlated subquery.",
+        "Explain the concept of a Deadlock in DBMS and how it can be prevented or detected.",
+        "What is a cursor in DBMS, and when would you use a implicit vs explicit cursor?",
+        "What is the purpose of the `COMMIT` and `ROLLBACK` commands in transaction management?",
+        "What is functional dependency in a relational database?",
+        "Explain the differences between optimistic and pessimistic locking mechanisms.",
+        "What is the Write-Ahead Logging (WAL) protocol and why is it essential for data durability?",
+        "What is the difference between horizontal partitioning (sharding) and vertical partitioning?",
+        "What is the CAP Theorem in the context of distributed database systems?"
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "question": [
+        "Detail the internal data structures of B-Trees and B+ Trees, and explain why B+ Trees are preferred for database indexing.",
+        "Explain the Multi-Version Concurrency Control (MVCC) mechanism and how it minimizes read-write locking conflicts.",
+        "How does the Two-Phase Locking (2PL) protocol ensure serializability, and what is the difference between Strict 2PL and Rigorous 2PL?",
+        "Describe the architectural workflow of the Two-Phase Commit (2PC) protocol in distributed databases, highlighting failure mitigation scenarios.",
+        "Explain how a cost-based Query Optimizer transforms a declarative SQL query into an operational, optimized physical execution plan.",
+        "What is Write Amplification in log-structured merge-tree (LSM-tree) based databases (like Cassandra/RocksDB) compared to B-tree databases?",
+        "How do databases resolve phantom reads at the Repeatable Read isolation level using Next-Key Locking or multi-versioning?",
+        "Explain the ARIES recovery algorithm (Analysis, Redo, and Undo phases) used to restore database consistency after a system crash.",
+        "What is a split-brain scenario in a distributed cluster, and how do consensus algorithms like Raft or Paxos prevent it?",
+        "Detail how vector databases index high-dimensional vector embeddings using HNSW (Hierarchical Navigable Small World) graphs for semantic search.",
+        "Explain the structural and performance trade-offs of Columnar storage layouts (e.g., Parquet) versus Row-oriented storage (e.g., MySQL InnoDB) for OLAP vs OLTP workloads.",
+        "What is the difference between a dense index and a sparse index, and how do block size constraints alter their indexing efficiency?",
+        "How does database federation or a distributed query engine compute a join across geographically isolated, heterogeneous data sources?",
+        "Explain how the NoSQL Cassandra architecture utilizes Consistent Hashing and Hinted Handoffs to achieve high availability and eventual consistency.",
+        "What are the precise behavioral differences between structural validation locks (Intent Shared and Intent Exclusive locks) and standard row-level locks?",
+        "Explain the performance implications and evaluation algorithms behind Hash Joins versus Sort-Merge Joins in heavy data warehouses.",
+        "How do database systems implement point-in-time recovery (PITR) using continuous archiving and automated transaction log shipping?",
+        "Explain how the Escalation of Locks (from row-level to page-level or table-level) occurs dynamically in engines like SQL Server and its performance impacts.",
+        "What are fourth (4NF) and fifth (5NF) normal forms, and what types of complex multi-valued or join dependencies do they eliminate?",
+        "Explain how the combination of Bloom Filters and compaction strategies minimizes read latencies inside an LSM-tree database engine architecture."
+      ]
+    }
+  ]
+}

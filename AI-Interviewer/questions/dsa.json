@@ -1,0 +1,83 @@
+{
+  "skill": "Data Structures and Algorithms (DSA) - Coding Problems",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "Given an array of integers `nums` and an integer `target`, return indices of the two numbers such that they add up to `target`. (Two Sum)",
+        "Given a string `s` containing just the characters '(', ')', '{', '}', '[' and ']', determine if the input string is valid. (Valid Parentheses)",
+        "Merge two sorted linked lists and return it as a new sorted list.",
+        "Given the root of a binary tree, return its inorder traversal as a list.",
+        "Given an array `nums`, move all 0's to the end of it while maintaining the relative order of the non-zero elements. (Move Zeroes)",
+        "Write a function to find the longest common prefix string amongst an array of strings.",
+        "Given an integer array `nums` sorted in non-decreasing order, remove the duplicates in-place such that each unique element appears only once.",
+        "Given a string `s`, reverse only all the vowels in the string and return it.",
+        "Given the head of a singly linked list, reverse the list and return its head.",
+        "Given an integer `n`, return true if it is a power of two. Otherwise, return false.",
+        "Given an array of integers, find if the array contains any duplicates.",
+        "Given two sorted integer arrays `nums1` and `nums2`, merge `nums2` into `nums1` as one sorted array.",
+        "Given the root of a binary tree, find its maximum depth.",
+        "Given an array `nums` containing `n` distinct numbers in the range `[0, n]`, return the only number in the range that is missing from the array.",
+        "Implement a function to check if a given string is a palindrome, considering only alphanumeric characters and ignoring cases.",
+        "Given an array `prices` where `prices[i]` is the price of a given stock on the $i^{th}$ day, find the maximum profit you can achieve by buying and selling once.",
+        "Given a non-empty array of integers `nums`, every element appears twice except for one. Find that single one.",
+        "Given the roots of two binary trees `p` and `q`, write a function to check if they are the same or not.",
+        "Given an integer array `nums`, find the contiguous subarray (containing at least one number) which has the largest sum and return its sum. (Kadane's Algorithm)",
+        "Given an array `nums` of size `n`, return the majority element (the element that appears more than `⌊n / 2⌋` times)."
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "question": [
+        "Given an array of strings `strs`, group the anagrams together. You can return the answer in any order.",
+        "Given a string `s`, find the length of the longest substring without repeating characters.",
+        "Given an integer array `nums`, return all the triplets `[nums[i], nums[j], nums[k]]` such that `i != j`, `i != k`, and `j != k`, and `nums[i] + nums[j] + nums[k] == 0`.",
+        "Given an $m \times n$ 2D binary grid `grid` which represents a map of '1's (land) and '0's (water), return the number of islands.",
+        "Given the head of a linked list, remove the $n^{th}$ node from the end of the list and return its head.",
+        "Given an unsorted array of integers `nums`, return the length of the longest consecutive elements sequence. (Do it in $O(n)$ time).",
+        "Given an integer array `nums` and an integer `k`, return the $k^{th}$ largest element in the array. (Note: It is the $k^{th}$ largest element in the sorted order, not the $k^{th}$ distinct element).",
+        "Given a container of directed dependencies, find an order of tasks/courses you should take to finish all courses. (Course Schedule II / Topological Sort)",
+        "Given a matrix of $m \times n$ elements, return all elements of the matrix in spiral order.",
+        "Implement a `LRUCache` class which supports `get` and `put` operations in $O(1)$ time complexity.",
+        "Given an integer array `nums`, find a contiguous non-empty subarray within the array that has the largest product, and return the product.",
+        "Given two strings `text1` and `text2`, return the length of their longest common subsequence. If there is no common subsequence, return 0.",
+        "Given a string `s` and a dictionary of strings `wordDict`, return true if `s` can be segmented into a space-separated sequence of one or more dictionary words.",
+        "Given the root of a binary tree, return the zigzag level order traversal of its nodes' values. (i.e., from left to right, then right to left for the next level and alternate between).",
+        "Given a `node` referred to in a connected undirected graph, return a deep copy (clone) of the graph.",
+        "You are given an integer array `coins` representing coins of different denominations and an integer `amount` representing a total amount of money. Return the fewest number of coins that you need to make up that amount.",
+        "Given an array of non-negative integers `nums`, you are initially positioned at the first index of the array. Each element in the array represents your maximum jump length at that position. Determine if you are able to reach the last index.",
+        "Given a non-empty string `s` and an abbreviation `abbr`, return whether the string matches the given abbreviation.",
+        "Given a binary tree, find the lowest common ancestor (LCA) of two given nodes in the tree.",
+        "Given an absolute path for a Unix-style file system, simplify it to the canonical path."
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "question": [
+        "Given an unsorted integer array `nums`, find the smallest missing positive integer. Your algorithm should run in $O(n)$ time and use $O(1)$ auxiliary space.",
+        "Given an array of integers `hard_edges` or a string `s` and a string `t` of lengths `m` and `n` respectively, return the minimum window substring of `s` such that every character in `t` (including duplicates) is included in the window.",
+        "You are given an array of $k$ linked-lists `lists`, each linked-list is sorted in ascending order. Merge all the linked-lists into one sorted linked-list and return it.",
+        "Given $n$ non-negative integers representing an elevation map where the width of each bar is 1, compute how much water it can trap after raining. (Trapping Rain Water)",
+        "Given a non-empty string `s` and a dictionary `wordDict` containing a list of non-empty words, add spaces in `s` to construct a sentence where each word is a valid dictionary word. Return all such possible sentences.",
+        "Given an integer array `nums` and an integer `k`, there is a sliding window of size `k` which is moving from the very left of the array to the very right. Return the max sliding window values array.",
+        "Given two sorted arrays `nums1` and `nums2` of size `m` and `n` respectively, return the median of the two sorted arrays. The overall run time complexity should be $O(\\log(m+n))$.",
+        "Given an unweighted, connected graph, find all critical connections (bridges) in the network.",
+        "Given a non-empty binary tree, return the maximum path sum. A path is defined as any sequence of nodes from some starting node to any node in the tree along the parent-child connections.",
+        "Serialize and Deserialize a Binary Tree: Design an algorithm to encode a tree structure into a string and decode this string back to the original tree structure.",
+        "Given an array of positive integers `nums` and an integer `k`, find the number of continuous subarrays where the product of all the elements in the subarray is strictly less than `k`.",
+        "Given a string `s` and a pattern `p`, implement regular expression matching with support for '.' and '*' where '.' matches any single character and '*' matches zero or more of the preceding element.",
+        "Given $n$ balloons, indexed from 0 to $n-1$. Each balloon is painted with a number on it, represented by an array `nums`. If you burst balloon `i` you will get `nums[i-1] * nums[i] * nums[i+1]` coins. Find the maximum coins you can collect by bursting the balloons wisely.",
+        "Implement a Trie (Prefix Tree) containing `insert`, `search`, and `startsWith` methods, but scale it to pass wild-card text matching constraints.",
+        "Given an integer array `nums`, return the number of all the reverse pairs in the array. A reverse pair is a pair `(i, j)` where `0 <= i < j < nums.length` and `nums[i] > 2 * nums[j]`.",
+        "There are $n$ cities connected by some number of flights. You are given an array `flights` where `flights[i] = [from_i, to_i, price_i]`. Now given all cities, a source, a destination, and at most `k` stops, find the cheapest price from source to destination.",
+        "Given a string `s`, find the rank of the string among all its permutations sorted lexicographically.",
+        "Given an array of integers `nums`, sorting the array using a custom implementation of a segment tree to count the number of smaller elements to the right of each element.",
+        "Given a 2D grid of size $m \times n$ containing integers, find the longest increasing path length in the matrix.",
+        "Given a sequence of integers, find the total number of distinct subsequences that match a target string pattern using a multi-dimensional dynamic programming state space."
+      ]
+    }
+  ]
+}

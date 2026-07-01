@@ -1,0 +1,83 @@
+{
+  "skill": "FastAPI",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is FastAPI, and what makes it notably faster than traditional Python frameworks like Flask or Django?",
+        "How do you initialize a basic FastAPI application and start its server using Uvicorn?",
+        "What is the purpose of Pydantic in FastAPI, and how is it used for request body validation?",
+        "How do you define path parameters in a FastAPI route (e.g., `/items/{item_id}`)?",
+        "How does FastAPI handle query parameters differently from path parameters in a route function?",
+        "What is the role of the `Query` and `Path` classes imported from `fastapi`?",
+        "How do you return a specific HTTP status code (like 201 Created or 404 Not Found) from an endpoint?",
+        "What is the purpose of the built-in interactive API documentation, and how do you access its two default formats?",
+        "How do you handle a basic POST request that accepts a JSON payload using a Pydantic model?",
+        "What is the significance of using `async def` instead of standard `def` when defining route handlers?",
+        "How do you read incoming request headers or cookies inside a FastAPI path operation function?",
+        "What is the purpose of the `HTTPException` class, and how do you raise it cleanly?",
+        "How can you serve static files (such as images or CSS) using FastAPI?",
+        "What is the function of the `response_model` parameter in a path operation decorator?",
+        "How do you define optional query parameters with default values in Python type hints?",
+        "What is the purpose of the `Form` parameter, and how do you capture standard HTML form data?",
+        "How do you implement basic route redirection using the `RedirectResponse` class?",
+        "What is the `app.mount()` method used for in a FastAPI project layout?",
+        "How do you extract a raw request body or use the `Request` object directly in an endpoint?",
+        "What is the purpose of configuration environmental tracking using `pydantic-settings` within a FastAPI application?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "questions": [
+        "What is the structural purpose of FastAPI's Dependency Injection system (`Depends`), and how does it optimize code reuse?",
+        "Explain how dependency yield mechanics (`yield`) work for managing resources like database sessions or network clients.",
+        "What is the difference between sub-dependencies and global dependencies, and how do you apply them to entire routers?",
+        "How do you organize a large-scale FastAPI application using `APIRouter` to modularize paths?",
+        "Explain how to configure Cross-Origin Resource Sharing (CORS) rules globally using `CORSMiddleware`.",
+        "How do you implement OAuth2 authentication with Password bearer and JWT tokens using FastAPI's built-in security utilities?",
+        "What is the operational difference between running background tasks using FastAPI's native `BackgroundTasks` versus an external broker like Celery?",
+        "How does FastAPI utilize Pydantic's `BaseModel` parsing mechanisms to handle data filtering and data sanitization via `response_model_exclude_unset`?",
+        "Explain how to handle file uploads in FastAPI using `UploadFile` versus the raw `File` byte stream parameter, emphasizing memory performance.",
+        "How do you build a custom middleware component in FastAPI to capture request processing latency metrics?",
+        "What is the difference between utilizing standard synchronous ORMs (like standard SQLAlchemy) versus asynchronous alternatives (like Tortoise-ORM or SQLModel) inside an async path operation?",
+        "How do you configure dynamic custom exception handlers globally using `app.add_exception_handler()`?",
+        "Explain how FastAPI performs automatic validation error formatting, and how you can override the default `RequestValidationError` response shape.",
+        "What is the significance of Starlette under the hood of FastAPI, and what core functionalities does it explicitly provide?",
+        "How do you structure integrated automated testing workflows using `TestClient` and `AsyncClient` from HTTPX against an async application?",
+        "Explain the performance implications of worker scaling in Uvicorn using the `--workers` flag versus container-level replication.",
+        "How do you enforce path-specific data validations using advanced Pydantic field constraints (`Field`, `Gt`, `MinLength`)?",
+        "What is the purpose of defining `tags` and `summary` metadata attributes within path operation decorators?",
+        "How do you implement connection pooling management inside startup and shutdown lifecycle events using the modern `lifespan` context manager?",
+        "Explain the 'N+1 Query Problem' in an async relational database workflow within FastAPI, and how to resolve it via eager loading fetches."
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "questions": [
+        "Explain the internal mechanics of FastAPI's request-parsing engine, highlighting how it utilizes inspect modules to dynamically map parameters into Starlette routes and Pydantic validators.",
+        "Detail the low-level execution pipeline of an `async def` endpoint when mixing nested synchronous dependencies, focusing on how Starlette's threadpool management prevents loop starvation.",
+        "How do the evaluation properties of AnyIO impact FastAPI's scalability when handling concurrent WebSocket connection states under intense asynchronous I/O spikes?",
+        "Explain the architectural differences and memory context isolations required when deploying multi-tenant database systems routing via dynamic async dependency injection overrides.",
+        "How do complex Pydantic configuration mutations (like generic models, recursive fields, and custom field validators using `model_validator(mode='before')`) alter OpenAPI schema generation overhead?",
+        "What is the internal execution overhead of applying deep ASGI middleware stacks over a FastAPI instance, and how do you optimize custom ASGI __call__ pathways for high-frequency low-latency microservices?",
+        "Detail how the routing resolution graph handles overlapping sub-dependency trees containing conflicting transactional lock states without triggering execution deadlocks.",
+        "What is OpenAPI schema personalization, and how do you manipulate `app.openapi_schema` to inject custom authentication bindings or dynamic security schemes dynamically at runtime?",
+        "Explain how the execution context of background tasks behaves under the hood when a premature client disconnection occurs (`req.is_disconnected()`), and how to safeguard against orphan resource leaks.",
+        "How do you configure strict containerized orchestration constraints (like Kubernetes termination lifecycles) to orchestrate graceful connection draining across active real-time SSE (Server-Sent Events) streaming routes?",
+        "Explain the difference between deep object mutation, schema inheritance, and dynamic runtime model compilation using Pydantic's `create_model` in high-throughput metadata ingestion hubs.",
+        "How does FastAPI's internal dependency caching logic (`use_cache=True`) alter execution paths across composite, multi-layered parameter matrices during a single client request execution loop?",
+        "What are advanced custom schema migrations setups using SQLModel and Alembic, and how do you ensure zero-downtime structural table alterations in a high-volume async production cluster?",
+        "Explain the low-level data serialization transformations and CPU bottlenecks encountered when parsing massive multi-gigabyte JSON array payloads using standard json encoders versus optimized drop-ins like `orjson` or `ujson` in FastAPI.",
+        "How do Virtual/Cloud-native constraints (such as serverless cold starts in AWS Lambda using Mangum) modify how you initialize application state, cache engines, and global configuration pooling layers?",
+        "Explain how strict static Type Safety can be maintained across a complex FastAPI codebase using `mypy` and strict type checkers when overriding deep dependency resolution signatures.",
+        "Detail how Uvicorn manages socket communication channels via loop protocols (like `uvloop`), and how to isolate socket-level configuration blocks to protect against advanced Slowloris denial-of-service vectors.",
+        "What is the architectural pattern for building an enterprise-ready Event-Driven microservice on top of FastAPI that uses background loops to interface directly with distributed event logs like Apache Kafka or RabbitMQ?",
+        "Explain how an asynchronous runtime decorator pattern or execution tracing interceptor can be constructed to stream multi-layered distributed trace spans from FastAPI directly into OpenTelemetry infrastructures.",
+        "How do you profile a high-throughput FastAPI application to isolate asynchronous event loop lag, memory leaks caused by global collection stores, and blocked execution paths using diagnostic tools like VizTracer, Py-Spy, and memory-profiler?"
+      ]
+    }
+  ]
+}

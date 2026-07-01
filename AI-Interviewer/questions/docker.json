@@ -1,0 +1,83 @@
+{
+  "skill": "Docker",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is Docker, and how does containerization differ fundamentally from traditional hardware virtualization?",
+        "What is the difference between a Docker Image and a Docker Container?",
+        "Explain the purpose of a `Dockerfile` and list its most common instructions (e.g., `FROM`, `RUN`, `CMD`).",
+        "How do you build a Docker image from a Dockerfile, and what command runs it into a container?",
+        "What is the difference between the `CMD` and `ENTRYPOINT` instructions in a Dockerfile?",
+        "How do you list all running containers, all local images, and stop a specific container from the CLI?",
+        "What is Docker Hub, and how do `docker pull` and `docker push` commands interact with it?",
+        "How do you view the real-time standard output logs of a running Docker container?",
+        "What is the purpose of the `-d` flag when executing `docker run`, and what does 'detached mode' mean?",
+        "How do you expose a port from inside a container to your local host machine using the `-p` flag?",
+        "What is the purpose of the `.dockerignore` file, and how does it optimize build workflows?",
+        "How do you execute an interactive shell command (like `bash`) inside an already running container?",
+        "What happens to the internal data of a container when that container is stopped and deleted?",
+        "What is Docker Compose, and what is the default filename used to define its multi-container services?",
+        "How do you remove unused containers, networks, and dangling images simultaneously using a single command?",
+        "What is the function of the `ENV` instruction vs the `ARG` instruction inside a Dockerfile?",
+        "How do you inspect the detailed low-level metadata configurations of a Docker object via the CLI?",
+        "What is the difference between copy-on-write (CoW) and image layers in Docker’s file allocation?",
+        "How do you pass environment variables into a container at runtime using the `docker run` command?",
+        "What is the purpose of the `WORKDIR` instruction, and why is it preferred over running `cd` inside a container?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "questions": [
+        "What is the structural and operational difference between Docker Volumes, Bind Mounts, and `tmpfs` mounts?",
+        "Explain how Docker Image Layer Caching works, and how to structure Dockerfile instructions to optimize build speeds.",
+        "What is the difference between the default network drivers in Docker: `bridge`, `host`, `none`, and `overlay`?",
+        "How does Docker Compose manage service dependencies, order-of-execution linkages, and automatic network creation under the hood?",
+        "What is a multi-stage Docker build, and how does it drastically minimize the final production image footprint?",
+        "Explain the purpose of Docker Content Trust (DCT) and how it validates the cryptographic integrity of pulled images.",
+        "What is the difference between running a container with root privileges versus configuring a dedicated non-root `USER` inside a Dockerfile?",
+        "How do you configure automatic container restart policies (`always`, `unless-stopped`, `on-failure`) inside production environments?",
+        "Explain how Linux Kernel namespaces (e.g., PID, NET, MNT) provide isolation environments for Docker containers.",
+        "What are Linux Control Groups (cgroups), and how do you limit a container's maximum CPU and memory usage allocation?",
+        "How do you share local data volumes or share networks across completely independent Docker Compose configurations?",
+        "Explain the workflow for building and pushing multi-architecture Docker images (e.g., `amd64` and `arm64`) using `docker buildx`.",
+        "What is the difference between standard Docker logging drivers (e.g., `json-file` vs `journald`), and how do you configure log rotation?",
+        "How do you inject sensitive deployment configurations or database credentials into containers using Docker Secrets or Compose environment files safely?",
+        "Explain the mechanics of a health check configuration (`HEALTHCHECK`) inside a Dockerfile, and how its statuses alter orchestration routines.",
+        "What is the purpose of the Docker Daemon (`dockerd`), and how does the Docker Client communicate with it via Unix sockets or TCP?",
+        "How do you copy files or directories between your local host filesystem and a running container without using volumes?",
+        "Explain how the `EXPOSE` instruction behaves inside a Dockerfile versus explicitly mapping ports at runtime.",
+        "What is an dangling image versus an unused image, and how do they manifest during repeated code compilation loops?",
+        "How do you troubleshoot a container that crashes immediately upon startup, and how can you override its entrypoint script for debugging?"
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "questions": [
+        "Explain the internal mechanics of the storage drivers architecture (Overlay2 vs Btrfs vs ZFS), highlighting page cache sharing, dentry layouts, and inode depletion limits.",
+        "Detail the low-level operational workflow of the Open Container Initiative (OCI) runtime engine lifecycle, focusing on how `dockerd` passes execution frames down through `containerd`, `containerd-shim`, and `runc`.",
+        "How do Linux capabilities configurations, AppArmor profiles, and Seccomp syscall filtering filters coordinate under the hood to harden container runtimes against container breakout vulnerabilities?",
+        "Explain the architectural differences, iptables rule manipulations, and routing latency overhead differences between standard Userland Proxy bridging and native Docker routing meshes.",
+        "How do multi-platform build pipelines handle emulation boundaries when cross-compiling foreign CPU architectures using QEMU integration rings inside `buildkit` layers?",
+        "What is the internal execution overhead of the Docker Overlay network driver, and how does it utilize VXLAN encapsulation, UDP routing ports, and distributed KV synchronization states inside Docker Swarm?",
+        "Detail how the BuildKit backend engine constructs directed acyclic graphs (DAGs) of build steps, focusing on concurrent execution parallelizations and remote asset cache exports.",
+        "What is Rootless Docker Mode, how does it securely map unprivileged user IDs using `uidmap` and `subuid` allocation subsystems, and what are its exact network performance degradation domains?",
+        "Explain how the Linux kernel handles Out-Of-Memory (OOM) killer events inside containers, focusing on how `oom_score_adj` is dynamically evaluated based on container memory hard limits vs soft limits.",
+        "How do client-side credential helpers integrate with cloud-native IAM platforms to authorize secure runtime credential handling across dynamic ephemeral environments without baking service tokens into disk storage layers?",
+        "Explain the precise performance penalties and file synchronization bottlenecks encountered when configuring high-frequency bind-mounted I/O operations across macOS/Windows virtualization layers (VirtioFS vs gRPC-FUSE).",
+        "How does the dynamic device mapping feature (`--device`) translate low-level kernel driver interfaces directly into unprivileged container spaces for high-throughput GPU or hardware acceleration pathways?",
+        "What are advanced custom Docker network plugins implementations, and how do they leverage BGP route advertisements or Macvlan subsystems to bridge containers directly into physical enterprise VLAN switching infrastructures?",
+        "Explain the low-level image manifest specification schema differences (Manifest Lists vs OCI Index formats), and how the container engine resolves precise content-addressable layer descriptors during pull operations.",
+        "How do Virtual/Cloud-native scaling constraints (such as AWS Fargate resource allocations or Kubernetes container runtime interface handshakes) alter how you pass termination signals (`SIGTERM`) down to init processes (`tini`)?",
+        "Explain how strict compliance audits can be automatically enforced on image security boundaries using advanced scanning engines like Trivy or Grype, specifically handling deep dependency vulnerabilities nested within multi-layered squashed baselines.",
+        "Detail how the Docker local state directory layout (`/var/lib/docker`) structures its internal object links, and how to manually recover orphaned volume blocks or repair corrupted layer metadata stores following unexpected host power losses.",
+        "What is the exact purpose of specifying storage driver backing systems (`ftype=1` on XFS), and how do bad underlying disk blocks compromise the layer-merging stability of directory hard links?",
+        "Explain how a dynamic multi-stage distributed caching strategy can be configured from scratch across global CI/CD pipelines using external inline register caches (`--cache-from=type=registry`) to achieve near-instantaneous build state resolutions.",
+        "How do you profile high-throughput production Docker environments to isolate severe thread contention, I/O wait peaks, and kernel-level network packet dropping rates using runtime diagnostic tools like `docker stats`, cAdvisor, eBPF/bpftrace, and core system tracing utilities?"
+      ]
+    }
+  ]
+}

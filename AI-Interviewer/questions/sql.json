@@ -1,0 +1,83 @@
+{
+  "skill": "SQL (Structured Query Language)",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is SQL and what is the difference between SQL and NoSQL databases?",
+        "What are the main subsets of SQL (e.g., DDL, DML, DCL, TCL)? Provide examples of commands for each.",
+        "What is a Primary Key, and how does it differ from a Unique Key constraint?",
+        "What is a Foreign Key, and how does it maintain referential integrity between tables?",
+        "Explain the purpose of the `SELECT DISTINCT` statement.",
+        "What is the difference between the `WHERE` clause and the `HAVING` clause?",
+        "How do you sort the results of a query in descending order using SQL?",
+        "What are the different types of JOINS available in standard SQL?",
+        "Explain the difference between an `INNER JOIN` and a `FULL OUTER JOIN`.",
+        "What is the purpose of the `GROUP BY` clause, and what types of functions typically accompany it?",
+        "What do aggregate functions like `COUNT()`, `SUM()`, `AVG()`, `MIN()`, and `MAX()` do?",
+        "How do you check for missing or `NULL` values in a table column filtering condition?",
+        "What is the function of the `LIKE` operator, and what do the `%` and `_` wildcards represent?",
+        "What is the difference between the `DROP`, `TRUNCATE`, and `DELETE` commands?",
+        "How do you add a new column to an existing table using SQL syntax?",
+        "What is an alias (`AS` keyword), and why is it useful when writing complex queries?",
+        "What is the purpose of the `AND`, `OR`, and `NOT` operators in a data filter definition?",
+        "How do you limit the number of rows returned by a SQL query across different database management systems?",
+        "What is the default sorting behavior of the `ORDER BY` clause if neither `ASC` nor `DESC` is specified?",
+        "What is the purpose of the `BETWEEN` operator in SQL filter criteria?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "questions": [
+        "What is a Subquery (Nested Query), and what is the difference between a correlated and non-correlated subquery?",
+        "Explain the concept of Database Normalization. Briefly describe 1NF, 2NF, and 3NF.",
+        "What is a Self-Join? Provide a practical business scenario where a table must be joined to itself.",
+        "What is the difference between `UNION` and `UNION ALL` in terms of data processing behavior and query performance?",
+        "Explain Window Functions in SQL. How do `ROW_NUMBER()`, `RANK()`, and `DENSE_RANK()` handle tied values?",
+        "What is a Database Index? How does it accelerate read paths, and what are its overhead trade-offs for write paths?",
+        "Explain the structural and performance differences between a Clustered Index and a Non-Clustered Index.",
+        "What is a Database View, and what are the operational performance differences between standard Views and Materialized Views?",
+        "Explain the `CASE` statement in SQL and provide an example of how to use it for data transformation.",
+        "What are the ACID properties of a database transaction? Briefly explain each property.",
+        "What is a Stored Procedure, and how does it differ fundamentally from a User-Defined Function (UDF)?",
+        "What is a Database Trigger? Name two distinct timing execution contexts where triggers can be fired.",
+        "Explain the functionality of the `EXISTS` operator versus the `IN` operator in subquery evaluation.",
+        "How do you find the $N^{th}$ highest salary from an Employee table without using vendor-specific top limits?",
+        "What is the purpose of the `COALESCE()` and `NULLIF()` functions in handling relational data anomalies?",
+        "Explain the difference between an optimistic lock and a pessimistic lock mechanism in high-concurrency database setups.",
+        "What is a Common Table Expression (CTE) using the `WITH` clause, and how does it compare to using a subquery?",
+        "How do you write a recursive CTE to traverse a hierarchical organizational structure (e.g., employee-manager reporting chains)?",
+        "What is an execution plan, and how do you use it to identify bottleneck conditions like full table scans?",
+        "Explain the structural difference between cross joining two datasets versus executing an inner join with no matching keys."
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "questions": [
+        "Detail the four ANSI SQL transaction isolation levels (Read Uncommitted, Read Committed, Repeatable Read, Serializable) and the concurrency anomalies (Dirty Read, Non-Repeatable Read, Phantom Read) each level eliminates.",
+        "Explain how Multi-Version Concurrency Control (MVCC) operates under the hood to handle high-volume read-write workloads without globally locking data rows.",
+        "What is the difference between pessimistic locking via `SELECT ... FOR UPDATE` versus optimistic concurrency control strategies using version tokens?",
+        "Detail the mathematical execution profile and engine sorting mechanics behind late row lookups when executing deep pagination offsets.",
+        "Explain how composite index configurations are bounded by the Leftmost Prefix Rule during execution, and describe how mixing range conditions alters subsequent index evaluation.",
+        "What is index condition pushdown (ICP) optimization, and how does it minimize data transfer boundaries between a database storage engine and the query processing layer?",
+        "Detail the operational execution lifecycle differences between a Hash Join, Merge Join, and Nested Loop Join inside a cost-based query optimizer engine.",
+        "How does a distributed database system resolve network partition faults while balancing availability and consistency states under the constraints of the CAP Theorem?",
+        "Explain the two-phase commit (2PC) protocol used to enforce atomic changes across distributed heterogeneous database node layouts.",
+        "What is write-ahead logging (WAL), and how does the log engine use checkpoints to guarantee structural data durability and crash recovery timelines?",
+        "Detail how modern column-oriented databases optimize aggregation vectors on analytical workloads compared to traditional row-oriented transactional engines.",
+        "Explain the optimization mechanics of query unnesting and predicate pushdown transformations executed by a query compiler during execution plan generation.",
+        "How do you diagnose and resolve metadata lock contentions or deadlock loops occurring on a high-throughput transaction platform?",
+        "Explain how database partitioning (Range, List, Hash) alters global primary key constraints, and discuss its performance impact on query execution paths.",
+        "What are the structural performance risks of using non-deterministic UUIDs as clustering keys compared to auto-incrementing sequential integers?",
+        "Explain the internal storage layout structural impact on performance when mixing advanced analytical window aggregates with large sliding partition parameters.",
+        "How do modern query optimizers leverage histogram statistics to calculate operational selectivity card ratios before picking an execution tree?",
+        "Explain the performance trade-offs of tracking history states using a Type 2 Slowly Changing Dimension (SCD) framework versus an immutable event log table ledger.",
+        "Detail the recovery strategies and structural isolation boundaries required when safely modifying live schemas on tables containing hundreds of millions of records without downtime.",
+        "How do databases utilize specialized lock escalation rules to convert numerous fine-grained row-level locks into coarse table-level locks when running massive update loops?"
+      ]
+    }
+  ]
+}

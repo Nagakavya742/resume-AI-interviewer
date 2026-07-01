@@ -1,0 +1,83 @@
+{
+  "skill": "Python - Coding Problems",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "Given an array of integers `nums` and an integer `target`, return indices of the two numbers such that they add up to `target`. (Two Sum)",
+        "Given a string `s`, reverse it and return the reversed string using standard Python slicing loops syntax.",
+        "Write a function to find the maximum element in an unsorted list without using the built-in `max()` utility.",
+        "Given a list of integers, write a pythonic list comprehension to filter out all odd numbers.",
+        "Implement a function to check if a given string is a palindrome (ignores case and non-alphanumeric characters).",
+        "Given an integer `n`, return the first `n` elements of the Fibonacci sequence generated iteratively.",
+        "Given a list containing duplicates, write a single-line expression to return a collection containing only unique elements.",
+        "Given two dictionaries `dict1` and `dict2`, write the syntax to merge them into a single comprehensive dictionary in Python 3.9+.",
+        "Write a function that counts the frequency of each character in a string and returns a dictionary mapping characters to counts.",
+        "Given a non-empty list of integers, every element appears twice except for one. Find that single one.",
+        "Given a string containing words separated by spaces, reverse the order of the words in the string.",
+        "Write a Python script to find the factorial of a number using structural recursion paths.",
+        "Given an integer array `nums`, move all 0's to the end of it while maintaining the relative order of the non-zero elements.",
+        "Given two lists, write a pythonic loop configuration to iterate over both of them simultaneously using the `zip()` function.",
+        "Write a function that checks whether a passed integer is a prime number or not.",
+        "Given an array `prices` where `prices[i]` is the price of a given stock on the $i^{th}$ day, find the maximum profit you can achieve by buying and selling once.",
+        "Given a string `s` containing just the characters '(', ')', '{', '}', '[' and ']', determine if the input string is valid.",
+        "Given a list of strings, return the longest string present in the list using the built-in `max()` function with a custom lambda key.",
+        "Write a function that accepts a variable number of positional arguments (`*args`) and returns their mathematical sum.",
+        "Given a multi-line text block, read it line by line and strip all trailing whitespaces from each line natively."
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "questions": [
+        "Given a string `s`, find the length of the longest substring without repeating characters.",
+        "Implement a custom Python generator function that yields prime numbers infinitely using a lazy evaluation state machine.",
+        "Write a custom Python decorator `@timer` that measures and prints the execution time of any wrapped function context.",
+        "Given an array of strings `strs`, group the anagrams together. You can return the answer in any order.",
+        "Given an $m \times n$ 2D binary grid `grid` which represents a map of '1's (land) and '0's (water), return the number of islands using a DFS/BFS loop.",
+        "Given an integer array `nums`, return all the triplets `[nums[i], nums[j], nums[k]]` such that `i != j`, `i != k`, and `j != k`, and `nums[i] + nums[j] + nums[k] == 0`.",
+        "Design and implement a custom Iterator class in Python containing explicit `__iter__` and `__next__` lifecycle methods.",
+        "Given a linked list, reverse it in-place using a standard pointer swapping loop layout.",
+        "Given an unsorted array of integers `nums`, return the length of the longest consecutive elements sequence in $O(n)$ time complexity.",
+        "Implement a custom Context Manager class utilizing `__enter__` and `__exit__` to safely manage a simulated network socket binding.",
+        "Given an integer array `nums` and an integer `k`, return the $k^{th}$ largest element in the array using a min-heap implementation via `heapq`.",
+        "Write a function that deeply flattens a nested list structure containing arbitrary depths of integers and lists (e.g., `[1, [2, [3, 4]], 5]`).",
+        "Given two strings `text1` and `text2`, return the length of their longest common subsequence using a dynamic programming matrix.",
+        "Given a log file path, write a memory-efficient script utilizing generator expressions to filter and yield lines containing the word 'ERROR'.",
+        "Implement a binary search algorithm on a sorted list and return the index of the target element, or -1 if it is missing.",
+        "Given a collection of intervals, merge all overlapping intervals and return an array of the non-overlapping intervals.",
+        "Explain how to construct a custom metaclass in Python to automatically log or validate attributes added to concrete target classes.",
+        "Given a dictionary of dependency mappings, implement a topological sorting routine to output a valid task execution order.",
+        "Write a generic function to perform a deep copy of an arbitrary nested object hierarchy without importing the built-in `copy` module.",
+        "Given an integer array `nums`, find a contiguous non-empty subarray within the array that has the largest product, and return the product."
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "questions": [
+        "Given an unsorted integer array `nums`, find the smallest missing positive integer. Your algorithm should run in $O(n)$ time and use $O(1)$ auxiliary space.",
+        "Explain the internal mechanics of Python's Global Interpreter Lock (GIL), and write a benchmark comparing CPU-bound execution scaling via `threading` vs `multiprocessing`.",
+        "Given two sorted arrays `nums1` and `nums2` of size `m` and `n` respectively, return the median of the two sorted arrays in $O(\\log(m+n))$ overall run time complexity.",
+        "Implement a high-performance LRU Cache class from scratch using a combination of a native Python dictionary and a custom Doubly Linked List node architecture.",
+        "Given a string `s` and a pattern `p`, implement regular expression matching with support for '.' and '*' where '.' matches any single character and '*' matches zero or more of the preceding element.",
+        "Detail the descriptor protocol in Python (`__get__`, `__set__`, `__delete__`), and write a custom validation property framework from raw primitives.",
+        "Given $n$ non-negative integers representing an elevation map where the width of each bar is 1, compute how much water it can trap after raining. (Trapping Rain Water)",
+        "Explain how Python's garbage collection system manages cyclic references using the generation tracking engine alongside standard reference counting mechanics.",
+        "You are given an array of $k$ linked-lists `lists`, each linked-list is sorted in ascending order. Merge all the linked-lists into one sorted linked-list and return it.",
+        "Write a custom asynchronous event loop scheduler from scratch utilizing the low-level `selectors` module and raw non-blocking generator co-routines.",
+        "Given a non-empty binary tree, return the maximum path sum across any sequence of parent-child node connection arrays.",
+        "Detail how the Method Resolution Order (MRO) algorithm (C3 Linearization) operates mathematically when constructing complex diamond multi-inheritance classes in Python.",
+        "Given a string `s` and a string `t` of lengths `m` and `n` respectively, return the minimum window substring of `s` such that every character in `t` (including duplicates) is included in the window.",
+        "Explain how the abstract syntax tree (`ast`) module can be utilized to intercept, validate, and safely execute untrusted mathematical input strings dynamically.",
+        "Given an integer array `nums` and an integer `k`, there is a sliding window of size `k` which is moving from the very left of the array to the very right. Return the max sliding window values array.",
+        "Write a structural memory profiler configuration that utilizes custom system frame hooks (`sys.settrace`) to trace local variable generation footprints inside a running loop context.",
+        "Given a 2D grid of size $m \times n$ containing integers, find the longest increasing path length in the matrix using dynamic programming combined with memoization.",
+        "Explain the performance compilation differences and internal bytecode transformations executed when running code blocks in Python's standard CPython vs PyPy JIT engine.",
+        "Given an array of positive integers `nums` and an integer `k`, find the total number of continuous subarrays where the product of all elements is strictly less than `k`.",
+        "Detail the structural layout optimization shifts required when rewriting high-frequency dictionary update loops into memory-tight structural definitions utilizing `__slots__` arrays."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "skill": "CSS (Cascading Style Sheets)",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is CSS and what is its primary purpose in web development?",
+        "What are the three ways to include CSS in an HTML document?",
+        "What is a CSS selector? Give an example of an element, class, and ID selector.",
+        "Explain the difference between a class selector (.) and an ID selector (#).",
+        "What is the CSS Box Model and what are its four components?",
+        "How do you change the background color and text color of an element in CSS?",
+        "What is the difference between `margin` and `padding`?",
+        "How do you make text bold or italic using CSS?",
+        "What is the purpose of the `font-family` property?",
+        "How do you center text inside an element?",
+        "What are the differences between external, internal, and inline styles?",
+        "How do you add a comment in a CSS file?",
+        "What property is used to change the size of text?",
+        "How do you remove the default underline from a hyperlink?",
+        "What does the `border-radius` property do?",
+        "What is the default value of the `position` property in CSS?",
+        "How do you make an element invisible using CSS? (Name at least two properties).",
+        "What is the purpose of the `z-index` property?",
+        "How do you apply a style to an element when a user hovers over it?",
+        "What is the difference between `width: 100%` and `width: auto`?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "question": [
+        "Explain CSS specificity and how the browser determines which styles to apply.",
+        "What is the difference between `display: none` and `visibility: hidden`?",
+        "What are the differences between standard CSS units: `px`, `em`, `rem`, `vw`, and `vh`?",
+        "Explain the core components of CSS Flexbox (e.g., main axis vs. cross axis).",
+        "What is the difference between `position: absolute`, `position: relative`, and `position: fixed`?",
+        "How does the `box-sizing: border-box` property change the layout calculations of the Box Model?",
+        "What are pseudo-classes and pseudo-elements? Give examples of both.",
+        "How do you create a basic two-dimensional layout using CSS Grid?",
+        "What is a CSS Media Query and how is it used to build responsive web designs?",
+        "Explain the difference between `opacity: 0` and the `rgba(0, 0, 0, 0)` color value.",
+        "What is the purpose of the `flex-grow`, `flex-shrink`, and `flex-basis` properties?",
+        "How do you center a `div` both horizontally and vertically using Flexbox?",
+        "What are CSS variables (Custom Properties) and how do you define and use them?",
+        "Explain the concept of collapsing margins in CSS layout design.",
+        "What is the difference between `min-width`, `max-width`, and `width`?",
+        "How do the `grid-template-columns` and `grid-gap` properties function in CSS Grid?",
+        "What is the purpose of the `@keyframes` rule and how does it connect with the `animation` property?",
+        "Explain the difference between the `transition` property and the `animation` property.",
+        "What are vendor prefixes (e.g., `-webkit-`, `-moz-`) and why are they sometimes necessary?",
+        "How do you clip or hide content that overflows its container using the `overflow` property?"
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "question": [
+        "Explain the technical mechanics of a Block Formatting Context (BFC) and how to explicitly trigger one.",
+        "How does the browser processing engine handle CSS containment (`contain` property) to optimize paint and layout performance?",
+        "Detail the mathematical layout algorithm behind the CSS Grid `minmax()` function combined with `auto-fill` vs. `auto-fit`.",
+        "Explain how the CSS Cascade Layers (`@layer`) rule alters traditional specificity and source-order calculations.",
+        "What is the Container Queries specification (`@container`), and how does it fundamentally structurally differ from Media Queries?",
+        "How does the browser calculate composite layers, and why do properties like `transform` and `opacity` trigger hardware acceleration over `top` and `left`?",
+        "Explain the performance implications of using complex layout calculations via nested `calc()`, `clamp()`, `min()`, and `max()` functions.",
+        "What is the `will-change` property, how does it optimize rendering pipelines under the hood, and what are the severe risks of overusing it?",
+        "Detail how subgrid functionality works in CSS Grid and how it maintains alignment across deeply nested DOM hierarchies.",
+        "How does the modern CSS Parent Selector `:has()` work, and what were the historical browser performance limitations that delayed its implementation?",
+        "Explain the layout behavior of `position: sticky` when interacting with parent containers containing `overflow: hidden` or absolute heights.",
+        "How do you implement a strictly container-relative, fluid typography system using advanced modern viewport clamp configurations without triggering text-aliasing bugs?",
+        "What are the explicit semantic and rendering operational layout differences between anonymous grid/flex items and standard text nodes?",
+        "Explain how the `mix-blend-mode` and `background-blend-mode` properties interact with stacking contexts and graphics pipeline layers.",
+        "What is a CSS Stacking Context? Detail at least five independent scenarios or properties that generate a brand new stacking context.",
+        "How does the browser render and compute layout changes under the strict containment rule (`contain: layout paint`) during highly dynamic DOM updates?",
+        "Explain the behavior of intrinsic sizing keywords like `min-content`, `max-content`, and `fit-content` across diverse container layout contexts.",
+        "How can print-specific CSS rules (`@page`, `break-inside`, `widows`, `orphans`) be designed to generate complex multi-page document pagination perfectly?",
+        "Explain how the Houdini Paint API enables developers to write custom low-level styling hooks directly into the browser's raw rendering engine pipeline.",
+        "What is the precise behavioral difference in font rendering engine mechanics between `font-display: swap`, `font-display: fallback`, and `font-display: block`?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "skill": "AWS",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is Amazon Web Services (AWS), and what are the main benefits of cloud computing over on-premises infrastructure?",
+        "What is the difference between an AWS Region and an Availability Zone (AZ)?",
+        "What is Identity and Access Management (IAM), and what are its core components (Users, Groups, Roles, Policies)?",
+        "What is Amazon EC2, and what are the primary differences between On-Demand, Reserved, and Spot instances?",
+        "What is Amazon S3, and what are the fundamental concepts of buckets and objects?",
+        "How do you secure data in an Amazon S3 bucket using public access blocks and bucket policies?",
+        "What is an Amazon VPC (Virtual Private Cloud), and what are public and private subnets?",
+        "What is the purpose of an Internet Gateway (IGW) vs a NAT Gateway in a VPC setup?",
+        "What is AWS Lambda, and how does the serverless computing model operate fundamentally?",
+        "What is the difference between Amazon RDS and Amazon DynamoDB in terms of database structure?",
+        "What is an Amazon Machine Image (AMI), and how is it used to launch EC2 instances?",
+        "What is the AWS Shared Responsibility Model, and which areas fall under the customer's responsibility?",
+        "What is Amazon CloudWatch, and how do you use it to monitor basic resource metrics and setup alarms?",
+        "What is the function of the AWS Free Tier, and how can you monitor your spending using AWS Budgets?",
+        "What is Elastic Load Balancing (ELB), and how does it distribute incoming application traffic?",
+        "What is the purpose of Amazon Route 53, and what are its primary DNS routing types?",
+        "What is the difference between Amazon EBS (Elastic Block Store) and Amazon EFS (Elastic File System)?",
+        "How do AWS Security Groups differ from Network Access Control Lists (NACLs) regarding state and scope?",
+        "What is AWS CloudFormation, and how does it support the concept of Infrastructure as Code (IaC)?",
+        "What is the purpose of the AWS Command Line Interface (CLI), and how do you configure it with access keys?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "questions": [
+        "What is the structural difference between an IAM Role and an IAM User, and when should an EC2 instance assume a Role?",
+        "Explain the evaluation logic of an IAM policy. How does AWS handle explicit denies vs implicit denies?",
+        "What is the difference between Application Load Balancer (ALB), Network Load Balancer (NLB), and Gateway Load Balancer (GWLB)?",
+        "How does AWS Auto Scaling coordinate with CloudWatch metrics and ELB target groups to scale EC2 fleets dynamically?",
+        "What is Amazon CloudFront, and how do edge locations, origin access control (OAC), and cache behaviors operate?",
+        "Explain the workflow of a multi-AZ deployment in Amazon RDS. How do synchronous replication and automated failovers behave?",
+        "What is Amazon DynamoDB provisioning capacity vs on-demand capacity, and how do Global Secondary Indexes (GSIs) work?",
+        "Explain how to configure a VPC Peering connection between two VPCs, including routing table modifications and CIDR constraints.",
+        "What is AWS Transit Gateway, and how does it simplify hub-and-spoke network architectures compared to full-mesh peering?",
+        "How do you implement secure cross-account access using IAM roles and external ID tokens?",
+        "What is AWS Key Management Service (KMS), and what is the difference between AWS-managed keys and Customer Managed Keys (CMKs)?",
+        "Explain S3 Storage Classes (Standard, Intelligent-Tiering, Standard-IA, Glacier) and how to configure Lifecycle Rules.",
+        "What is AWS Systems Manager (SSM) Parameter Store vs AWS Secrets Manager, and how do they handle credential rotation?",
+        "How do you debug an AWS Lambda cold start, and what is the function of Provisioned Concurrency?",
+        "What is AWS Step Functions, and how does it help orchestrate complex, distributed microservices pipelines?",
+        "Explain how Amazon VPC Endpoints (Interface vs Gateway) allow resources to securely access AWS services without an Internet Gateway.",
+        "What is AWS Organizations, and how do Service Control Policies (SCPs) restrict administrative permissions across member accounts?",
+        "How do you configure an AWS Client VPN or an AWS Site-to-Site VPN to securely bridge on-premises data centers into a VPC?",
+        "What is the purpose of AWS X-Ray, and how does it help trace performance bottlenecks across distributed microservices architectures?",
+        "Explain the difference between S3 server-side encryption methods: SSE-S3, SSE-KMS, and SSE-C."
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "questions": [
+        "Explain the internal routing and packet encapsulation mechanics of AWS Hyperplane, highlighting how it powers NAT Gateways, NLBs, and PrivateLink.",
+        "Detail the low-level architectural execution of AWS Nitro Enclaves, focusing on how CPU/memory isolation is cryptographically guaranteed away from the host EC2 engine.",
+        "How do IAM Policy Evaluation Logic boundaries interact under the hood when combining Multi-Account SCPs, Permission Boundaries, Resource Policies, and Session Policies?",
+        "Explain the structural design differences, conflict resolution rules, and read/write synchronization latencies of DynamoDB Global Tables across multi-region active-active clusters.",
+        "How do complex Amazon Aurora storage architectures abstract physical disk blocks into a log-structured, distributed virtual volume tier with six-way replication?",
+        "What is the operational execution overhead of the S3 Strong Read-After-Write Consistency engine, and how does it handle high-frequency concurrent mutations without lock degradation?",
+        "Detail how AWS KMS envelope encryption orchestrates cryptographic data transitions using plaintext and ciphertext data keys without exposing master keys to the memory space.",
+        "What is AWS CloudFront multi-origin failover orchestration, and how do you configure custom Lambda@Edge or CloudFront Functions to dynamically rewrite headers at the microsecond scale?",
+        "Explain how Advanced VPC Routing loops utilize BGP Route Advertisements over AWS Direct Connect Gateway with Active/Active or Active/Passive Link Aggregation Groups (LAG).",
+        "How do you configure strict zero-trust network governance inside a multi-account EKS (Elastic Kubernetes Service) architecture using AWS VPC CNI, Security Groups for Pods, and IAM Roles for Service Accounts (IRSA)?",
+        "Explain the precise performance degradation profiles and data isolation trade-offs encountered when building massive asynchronous message processing rings using SQS FIFO queues vs Amazon Kinesis Data Streams.",
+        "How does the AWS CloudFormation engine track resource state drifts under the hood, and how do you construct custom Resource Providers using the CloudFormation CLI to manage external SaaS platforms?",
+        "What are advanced AWS Control Tower personalization paradigms, and how do you orchestrate automated landing zone account customization pipelines using AFT (Account Factory for Terraform)?",
+        "Explain the low-level data transformation, sharding schemas, and compute-storage isolation differences between Amazon Redshift RA3 instances with managed storage vs classic dense-compute clusters.",
+        "How do Virtual/Cloud-native scaling constraints (such as Lambda burst limitations, regional API Gateway rate-throttling caps, and KMS cryptographic quota limits) alter enterprise architecture disaster recovery blueprints?",
+        "Explain how strict compile-time type safety and drift prevention can be maintained across a global enterprise infrastructure using AWS Cloud Development Kit (CDK) constructs with custom aspect validators.",
+        "Detail how the Route 53 Application Recovery Controller (ARC) processes high-availability routing checks, focusing on data plane isolation guarantees when the control plane is completely unavailable.",
+        "What is the precise runtime execution overhead of enabling AWS WAF (Web Application Firewall) rule groups with deep inspection parsing on high-throughput ALB endpoints, and how do you optimize token buckets?",
+        "Explain how a dynamic, multi-region event-driven mesh can be configured from scratch using Amazon EventBridge cross-region event routing, highlighting custom schema registry validations and retry policies with dead-letter queues (DLQs).",
+        "How do you profile and diagnose severe latency spikes, packet drops, and thread starvation in massive multi-region AWS footprints using advanced tool suites like VPC Flow Logs with Athena, CloudWatch Contributor Insights, and AWS Compute Optimizer audits?"
+      ]
+    }
+  ]
+}

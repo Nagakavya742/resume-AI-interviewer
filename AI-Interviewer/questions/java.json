@@ -1,0 +1,83 @@
+{
+  "skill": "Java",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is Java and what does it mean that it is platform-independent?",
+        "What is the difference between JDK, JRE, and JVM?",
+        "What are the access modifiers available in Java?",
+        "What is the default value of local variables vs instance variables in Java?",
+        "Explain the difference between an overloaded method and an overridden method.",
+        "What is the purpose of the 'static' keyword in Java?",
+        "What is the difference between `==` and the `equals()` method when comparing objects?",
+        "What is a constructor, and can a class have multiple constructors?",
+        "What is the purpose of the 'this' and 'super' keywords?",
+        "What are wrapper classes in Java, and what is autoboxing/unboxing?",
+        "What is the difference between a String, StringBuffer, and StringBuilder?",
+        "How do you handle exceptions in Java using try, catch, and finally blocks?",
+        "What is the difference between checked and unchecked exceptions?",
+        "What is the root class of the entire Java class hierarchy?",
+        "What is an array in Java, and how do you find its length?",
+        "What is the purpose of the 'break' and 'continue' statements in loops?",
+        "How do you create an object of a class in Java?",
+        "What is the purpose of the `main` method signature (`public static void main(String[] args)`)?",
+        "What are the primitive data types available in Java?",
+        "What is the purpose of the `package` statement in a Java source file?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "question": [
+        "What is the structural difference between an Abstract Class and an Interface in Java?",
+        "Explain the Java Collection Framework hierarchy. Differentiate between List, Set, and Map.",
+        "What is the difference between `ArrayList` and `LinkedList` in terms of performance and implementation?",
+        "How does a `HashMap` work internally in Java? Explain hashing, buckets, and collision resolution.",
+        "What is the significance of overriding both `hashCode()` and `equals()` together?",
+        "What is the purpose of the 'final' keyword when applied to variables, methods, and classes?",
+        "Explain the concept of Garbage Collection in Java and how the `System.gc()` method behaves.",
+        "What is the difference between `fail-fast` and `fail-safe` iterators?",
+        "What are Java Generics, and what is the difference between `List<Object>` and `List<?>`?",
+        "Explain the different ways to create a thread in Java (Extending `Thread` vs Implementing `Runnable`).",
+        "What is the purpose of the `synchronized` keyword, and how does it prevent race conditions?",
+        "What is the difference between `throw` and `throws` keywords in exception handling?",
+        "Explain the concept of Marker Interfaces in Java with examples like `Serializable` or `Cloneable`.",
+        "What is a memory leak in Java, and how can it occur despite automatic Garbage Collection?",
+        "What are Functional Interfaces and Lambda Expressions introduced in Java 8?",
+        "Explain the Stream API in Java 8. Differentiate between intermediate and terminal operations.",
+        "What is the difference between `HashMap` and `ConcurrentHashMap` in a multi-threaded environment?",
+        "What is the purpose of the `Optional` class introduced in Java 8, and how does it prevent `NullPointerException`?",
+        "Explain the difference between shallow cloning and deep cloning of Java objects.",
+        "What is the 'Diamond Problem' in inheritance, and how does Java handle it using Default Methods in interfaces?"
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "questions": [
+        "Explain the internal mechanics of the JVM Memory Model, highlighting the differences between Heap, Stack, Metaspace, and Native Memory.",
+        "Detail the operational workflow of advanced Garbage Collectors like G1 (Garbage-First) or ZGC, focusing on concurrent marking and compaction phases.",
+        "How do the Java Memory Model (JMM) happens-before rules, instruction reordering, and the `volatile` keyword establish thread-safe visibility?",
+        "Explain the architectural differences and internal state management between `ReentrantLock` and standard built-in `synchronized` blocks.",
+        "How do structural synchronizers like `CountDownLatch`, `CyclicBarrier`, and `Phaser` coordinate concurrent execution phases across multiple threads?",
+        "What is Thread Local Storage (`ThreadLocal`), how does it mitigate concurrency overhead, and what are its exact risks regarding container memory leaks?",
+        "Detail how the ForkJoinPool engine framework operates under the hood, focusing on its work-stealing scheduling algorithm optimization.",
+        "What is Java Reflection, how do you dynamically instantiate classes, and what are its extreme performance and security vulnerabilities?",
+        "Explain how the dynamic class loader subsystem operates using the delegation hierarchy principle (Bootstrap, Extension, Application).",
+        "How do Java 9+ Modules (`Project Jigsaw`) enforce strong encapsulation, and how does it alter traditional classpath visibility rules?",
+        "Explain the difference between strong references, soft references, weak references, and phantom references in advanced cache management setups.",
+        "How does the CompletableFuture API orchestrate complex, non-blocking asynchronous pipeline chains using custom thread pool executors?",
+        "What are Java Records and Sealed Classes introduced in modern Java versions, and how do they restrict class hierarchies architecturally?",
+        "Explain the low-level byte manipulation and synchronization overhead differences between the standard Java Serialization API and alternative wire formats like Protocol Buffers.",
+        "How do Virtual Threads (`Project Loom`) achieve high-throughput concurrency compared to traditional platform (OS-mapped) threads?",
+        "Explain how Type Erasure impacts generic type information at compile time vs runtime, and how to capture it using anonymous inner sub-classes (Super Type Tokens).",
+        "Detail how the JIT (Just-In-Time) compiler optimizes bytecode execution at runtime using techniques like method inlining and escape analysis.",
+        "What is the purpose of the Unsafe class (`sun.misc.Unsafe`), and how do direct memory off-heap allocations bypass standard GC constraints?",
+        "Explain how a dynamic proxy instance (`java.lang.reflect.Proxy`) interceptor works under the hood to power AOP frameworks like Spring.",
+        "How do you profile high-throughput Java applications to identify CPU contention, database lock bottlenecks, and object allocation churn using Java Flight Recorder (JFR)?"
+      ]
+    }
+  ]
+}

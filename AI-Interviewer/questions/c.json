@@ -1,0 +1,83 @@
+{
+  "skill": "C Language",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is C language and what are its core features?",
+        "What is the difference between local and global variables in C?",
+        "What is the purpose of the main() function in C?",
+        "What are data types in C and how many bytes does an integer typically occupy?",
+        "What is the function of the printf() and scanf() methods?",
+        "What is a pointer in C and how do you declare it?",
+        "Explain the difference between `i++` and `++i`.",
+        "What is the purpose of the #include directive?",
+        "What is an array and how do you access its elements?",
+        "What is the difference between a structure and a union?",
+        "What does the break statement do inside a loop or switch case?",
+        "What is the significance of the '\\0' character in C strings?",
+        "How do you define a constant variable in C?",
+        "What is the function of the keyword 'return'?",
+        "What is the difference between a while loop and a do-while loop?",
+        "What are bitwise operators in C?",
+        "How do you find the size of a data type or variable in C?",
+        "What is the purpose of the 'default' case in a switch statement?",
+        "What is a syntax error versus a runtime error?",
+        "How do you comment code in C (single-line and multi-line)?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "question": [
+        "What is the difference between call by value and call by reference?",
+        "Explain dynamic memory allocation functions: malloc(), calloc(), realloc(), and free().",
+        "What is a dangling pointer and how can it be avoided?",
+        "What is the difference between `#define` and `const` in C?",
+        "Explain the concept and utility of function pointers.",
+        "What is a storage class in C? Explain auto, extern, static, and register.",
+        "How do you implement a simple linked list node using structures in C?",
+        "What is the purpose of the 'typedef' keyword?",
+        "What is a memory leak and how do you prevent it in C?",
+        "What is the difference between `string.h` functions strcpy() and strncpy()?",
+        "Explain the execution behavior of the switch statement if a 'break' is omitted (fall-through).",
+        "What are macros in C, and what are conditional compilation directives like #ifdef and #ifndef?",
+        "How do you pass a two-dimensional array to a function?",
+        "What is the difference between text mode and binary mode when handling file I/O?",
+        "What is structure padding and why does the compiler do it?",
+        "Explain how the keyword 'static' modifies the scope and lifetime of a local function variable.",
+        "What is a null pointer and how is it different from an uninitialized pointer?",
+        "How do you detect a memory error using tools or specific return checks from malloc?",
+        "What is the purpose of the 'volatile' keyword in C?",
+        "How do you use command-line arguments in C? Explain `argc` and `argv`."
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "question": [
+        "What is undefined behavior in C? Give three common scenarios that trigger it.",
+        "Explain the concept of memory alignment and how structure packing (`#pragma pack`) impacts performance.",
+        "What is a void pointer (`void *`) and how is it used to achieve polymorphism/generic programming in C?",
+        "Explain the difference between `char *str = \"Hello\";` and `char str[] = \"Hello\";` in terms of memory layout.",
+        "How does the compiler evaluate complex declarations? Decipher: `void (*(*f[])())()`.",
+        "What is sequence point rule in C, and why is `i = i++` problematic?",
+        "Explain the layout of a C program's memory (Text, Data, BSS, Heap, Stack).",
+        "What is stack overflow, and how can a deeply nested recursive function cause it?",
+        "How do you implement a generic safe macro that evaluates the maximum of two numbers without side effects?",
+        "What is buffer overflow, and how do functions like gets() expose security vulnerabilities?",
+        "Explain the concept of strict aliasing rules in C and how type-punning affects optimization.",
+        "How would you implement custom atomic operations or handle race conditions in multi-threaded C code without standard high-level libraries?",
+        "What are inline functions in C99, and how do they differ from preprocessor macros?",
+        "How do you write a program to detect whether the underlying system architecture is Big Endian or Little Endian?",
+        "What is the function of setjmp and longjmp in C, and how do they simulate exception handling?",
+        "Explain how signals work in C and how to write a safe custom signal handler.",
+        "What is a memory barrier (or fence), and why is it necessary when writing lock-free data structures in C?",
+        "How does the C preprocessor stringizing (`#`) and token-pasting (`##`) operators work?",
+        "What is a deep comparison versus a shallow comparison of nested structures containing dynamically allocated pointers?",
+        "Explain how the link phase works in C compilation, focusing on the differences between static linking (.a/.lib) and dynamic linking (.so/.dll)."
+      ]
+    }
+  ]
+}

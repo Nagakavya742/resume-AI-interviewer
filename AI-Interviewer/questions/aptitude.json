@@ -1,0 +1,83 @@
+{
+  "skill": "Aptitude",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is the average of the first 50 natural numbers?",
+        "If a person sells an article for $240 and makes a 20% profit, what was the cost price?",
+        "A car travels at a speed of 60 km/h. How far will it travel in 2.5 hours?",
+        "What is 15% of 1200?",
+        "If 5 men can complete a piece of work in 6 days, how many days will 10 men take to finish the same work?",
+        "Find the simple interest on $5000 at a rate of 10% per annum for 2 years.",
+        "The ratio of two numbers is 3:4. If their sum is 70, find the larger number.",
+        "If the side of a square is increased by 10%, by what percentage does its area increase?",
+        "A train 100 meters long passes a telegraph post in 6 seconds. Find the speed of the train in km/h.",
+        "What is the next number in the sequence: 2, 4, 8, 16, 32, ...?",
+        "If a principal doubles itself in 5 years under simple interest, what is the rate of interest?",
+        "Find the lowest common multiple (LCM) of 12, 18, and 24.",
+        "A fraction becomes 1/2 when 1 is subtracted from the numerator. What is the fraction if its denominator is 8?",
+        "If 3 apples cost as much as 2 oranges, how many apples can you buy for the price of 12 oranges?",
+        "A tank can be filled by Pipe A in 4 hours and emptied by Pipe B in 6 hours. If both open together, how long to fill it?",
+        "Find the median of the following dataset: 12, 5, 22, 3, 17, 19, 10.",
+        "The price of petrol increases by 25%. By how much percent must a user reduce consumption to keep expenditure same?",
+        "In a class of 60 students, 40% are girls. How many boys are there in the class?",
+        "If 12 items are bought for $10 and sold at 10 items for $12, what is the gain percentage?",
+        "What is the probability of getting a sum of 7 when two fair dice are rolled?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "question": [
+        "A sum of money compounded annually becomes $1331 in 3 years and $1210 in 2 years. Find the rate of interest.",
+        "A and B start a business investing $20000 and $30000 respectively. If total profit is $15000, what is A's share?",
+        "A boat goes 24 km upstream and 28 km downstream in 6 hours. It goes 30 km upstream and 21 km downstream in 6.5 hours. Find the speed of the boat in still water.",
+        "How many words can be formed using all the letters of the word 'MATRIX' such that vowels always come together?",
+        "Two trains of lengths 140m and 160m are running in opposite directions at 60 km/h and 40 km/h. How long to cross each other?",
+        "The average weight of 8 persons increases by 2.5 kg when a new person comes in place of one weighing 65 kg. Find the weight of the new person.",
+        "A dealer marks his goods 30% above cost price and then allows a 10% discount. What is his net profit percentage?",
+        "In an examination, 35% of candidates failed in English and 40% failed in Math. If 15% failed in both, what % passed in both?",
+        "An accurate clock shows 8 o'clock in the morning. Through how many degrees will the hour hand rotate when the clock shows 2 o'clock in the afternoon?",
+        "How many integers between 100 and 300 are divisible by both 4 and 6?",
+        "Find the coordinates of the point that divides the line segment joining (1, 2) and (4, 5) in the ratio 2:1 internally.",
+        "A basket contains 5 red, 4 blue, and 3 green balls. If 3 balls are drawn at random, what is the probability that they are of different colors?",
+        "A can do a work in 15 days and B in 20 days. They work together for 4 days, then A leaves. How long will B take to finish the remaining work?",
+        "A sum of $7000 is divided among A, B, and C such that A gets twice as much as B, and B gets thrice as much as C. Find B's share.",
+        "The perimeter of a rectangle is 60 cm and its diagonal is 25 cm. Find the area of the rectangle.",
+        "If $3^{x-y} = 27$ and $3^{x+y} = 243$, find the value of x.",
+        "A person covers half his journey at 40 km/h and the remaining half at 60 km/h. What is his average speed for the entire journey?",
+        "In a mixtures of 60 liters, the ratio of milk and water is 2:1. How many liters of water must be added to make the ratio 1:2?",
+        "Find the remainder when $7^{105}$ is divided by 6.",
+        "At what time between 4 and 5 o'clock will the hands of a clock be at a right angle for the first time?"
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "question": [
+        "A and B run a 1 km race. A wins by 50 meters or 10 seconds. Find the time taken by A to complete the race.",
+        "Find the number of trailing zeros in the value of 125!",
+        "Three pipes A, B, and C can fill a tank in 6 hours. After working together for 2 hours, C is closed and A and B fill the remaining part in 7 hours. How many hours will C alone take to fill the tank?",
+        "What is the remainder when $2^{256}$ is divided by 17?",
+        "A bag contains 4 red, 5 white, and 6 black balls. Three balls are drawn at random. What is the probability that at least one ball is red?",
+        "The compound interest on a certain sum for 2 years at 10% per annum is $420. Find the difference between compound interest and simple interest for 3 years on the same sum at the same rate.",
+        "A contractor undertakes to build a wall in 50 days and employs 100 men. After 35 days, he finds only 2/5 of the work is done. How many extra men must he employ to finish on time?",
+        "Find the value of x that satisfies the equation $\\log_2(x) + \\log_4(x) + \\log_{16}(x) = 7$.",
+        "A master thief steals a car at 1:00 PM and drives it at 45 km/h. The theft is discovered at 2:00 PM and the owner chases in another car at 60 km/h. At what time will the owner catch the thief?",
+        "In a geometric progression, the sum of the first two terms is 8 and the sum of the first four terms is 80. Find the common ratio if it is positive.",
+        "How many four-digit numbers can be formed using digits 0, 1, 2, 3, 4, 5 such that the number is divisible by 5 and repetition of digits is not allowed?",
+        "A person leaves an estate worth $210,000 to be divided between his two sons aged 10 and 12, such that when they reach 18, they receive equal amounts at 10% compound interest annually. Find the initial share of the younger son.",
+        "An optimization problem states that a manufacturing unit yields profit according to $P(x) = -2x^2 + 120x - 500$, where x is items produced. How many items maximize profit?",
+        "Find the total number of positive integer solutions to the equation $x + y + z = 15$.",
+        "Two points are selected at random on a straight line segment of length L. What is the probability that the distance between them is less than L/3?",
+        "A man rows locally to a place 48 km distant and back in 14 hours. He finds that he can row 4 km with the stream in the same time as 3 km against the stream. Find the rate of the stream.",
+        "In a survey of 1000 consumers, 720 liked product A and 450 liked product B. What is the least number of consumers that must have liked both products?",
+        "If $\\alpha$ and $\\beta$ are roots of the quadratic equation $x^2 - 5x + 6 = 0$, evaluate the value of $\\alpha^4 + \\beta^4$.",
+        "A multi-stage process has a failure rate of 10% in the first stage, 5% in the second stage, and 2% in the third stage. What is the overall success probability of the process?",
+        "Five couples attend a dinner party. If they are to be seated randomly around a circular table, what is the probability that every husband sits next to his wife?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "skill": "REST API",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What does REST stand for, and what are the foundational principles behind architectural style?",
+        "What is the difference between a REST API and a standard web service?",
+        "Explain the exact purpose of the primary HTTP request methods: GET, POST, PUT, DELETE.",
+        "What is the difference between a safe HTTP method and an idempotent HTTP method?",
+        "What do the major HTTP status code categories signify (1xx, 2xx, 3xx, 4xx, 5xx)?",
+        "What is the difference between path parameters (e.g., `/users/123`) and query parameters (e.g., `/users?id=123`)?",
+        "What is a payload (request/response body), and what is the most common data format used in modern REST APIs?",
+        "What is the purpose of HTTP headers, and what do the `Content-Type` and `Accept` headers specify?",
+        "What is a resource URI, and what are the best practices for naming REST endpoints cleanly?",
+        "What is the difference between the HTTP status codes `401 Unauthorized` and `403 Forbidden`?",
+        "What is the purpose of the `HTTP 201 Created` status code, and what header should accompany it?",
+        "How do you pass authentication metadata (like an API Key or Token) inside a standard REST request?",
+        "What is the function of the `HTTP 404 Not Found` status code, and when should a server issue it?",
+        "What is statelessness in REST, and how does it alter how the server manages client context state?",
+        "What is the difference between the `PUT` and `PATCH` methods when updating a resource?",
+        "What are CRUD operations, and how do they map to standard HTTP methods in a RESTful interface?",
+        "What is the purpose of the `OPTIONS` HTTP method, and when does a client browser invoke it automatically?",
+        "How do you handle basic API responses that return zero results or empty lists without throwing errors?",
+        "What is the purpose of Base URLs in API construction, and how do they assist environment separation?",
+        "What is URL Encoding, and why is it necessary when transmitting special characters inside request strings?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "questions": [
+        "What is the structural and performance difference between standard offset pagination (`limit`/`offset`) and cursor-based pagination?",
+        "Explain how Cross-Origin Resource Sharing (CORS) security handshakes work. What is a preflight request, and which headers govern it?",
+        "What is the difference between implementing API versioning via the URL path, custom query parameters, or accept headers (content negotiation)?",
+        "How does a REST API utilize cache-control policies under the hood? Differentiate between `ETag`, `Last-Modified`, and `Cache-Control` headers.",
+        "What is the operational significance of the HATEOAS (Hypermedia As The Engine Of Application State) constraint in mature REST architectures?",
+        "What is the purpose of an API Gateway, and how does it handle centralized tasks like rate limiting, SSL termination, and routing?",
+        "Explain the concept of Rate Limiting. Differentiate between Token Bucket, Leaky Bucket, and Fixed Window algorithms.",
+        "What is Idempotency Key implementation, and how do you ensure safe request retries on a POST transaction endpoint?",
+        "What are webhooks, and how do they invert the traditional client-server request-response paradigm for real-time events?",
+        "Explain how to safely design long-running async background operations in REST using `202 Accepted` and polling status endpoints.",
+        "What is the difference between JWT (JSON Web Tokens) and traditional opaque session tokens regarding server-side validation overhead?",
+        "How do you design a centralized error payload schema that communicates application-specific error domains alongside HTTP status codes?",
+        "Explain the security vulnerabilities associated with exposing mass-assignment endpoints, and how to filter inputs using strong DTO structures.",
+        "What is the purpose of content negotiation, and how does a server dynamically render XML or JSON based on client desires?",
+        "How do you prevent data racing anomalies during concurrent resource edits using optimistic locking headers like `If-Match`?",
+        "Explain the best practices for structuring composite bulk or batch resource creation payloads within a single REST transaction loop.",
+        "What is the structural performance impact of deep nested resources (e.g., `/authors/1/books/2/chapters/3`) vs flattened endpoint architectures?",
+        "How do you implement field-filtering options (sparse fieldsets) to allow clients to request only a subset of object keys?",
+        "Explain how to configure secure transport layer configurations (HSTS, TLS cipher suites) specifically targeting REST API endpoints.",
+        "What is the 'Over-fetching and Under-fetching Problem' inherent to REST, and what common architectural compromises resolve it?"
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "questions": [
+        "Explain the internal mechanics of HTTP/2 and HTTP/3 multiplexing pipelines, highlighting how header compression (HPACK/QPACK) and stream states optimize REST high-frequency low-latency microservices.",
+        "Detail the low-level operational workflow of parsing multi-gigabyte chunked transfer-encoded JSON streams inside an API gateway without causing memory amplification crashes.",
+        "How do the REST uniform interface constraints, dynamic reverse proxy layerings, and microservices boundary states interact under the hood to ensure horizontal scalability across mixed regional availability clusters?",
+        "Explain the architectural design differences, performance profiles, and query optimization paths when mapping a distributed graph dataset into strict REST endpoints versus a unified GraphQL schema grid.",
+        "How do complex security patterns like OAuth 2.1 Mutual TLS (mTLS) sender-constrained tokens and Proof Key for Code Exchange (PKCE) defend high-value financial REST transactions from interception?",
+        "What is the operational execution overhead of compiling deep OpenAPI / Swagger specifications into dynamic runtime validation engines, and how do you mitigate JSON-schema evaluation lags?",
+        "Detail how distributed tracing context propagation layers (e.g., W3C Trace Context headers) track transactional dependency states across deeply nested synchronous REST microservice cascades.",
+        "What is API contract drift optimization, and how do you design an automated backward-compatibility evaluation layer inside CI/CD pipelines using structural schema diff analysis?",
+        "Explain how the execution context of globally distributed edge-computed APIs handles dynamic localized response modifications while coordinating cache invalidations across hundreds of CDN edge servers.",
+        "How do you configure strict multi-tenant data isolation and resource quota governance models directly inside an API Management tier using dynamic token-claim injection vectors?",
+        "Explain the precise performance degradation profiles and system bottlenecks encountered when running high-frequency reverse proxy URL rewrites and deep request regex validations under intense connection spikes.",
+        "How does the Circuit Breaker pattern (e.g., via Envoy or Resilience4j) intercept cascading failures across inter-service REST communication rings during database lock escalations?",
+        "What are advanced custom REST protocol-translation paradigms, and how do you build a low-overhead abstraction layer that transparently transcodes incoming REST requests into ultra-fast gRPC protobuf payloads?",
+        "Explain the low-level serialization differences and computational CPU overhead discrepancies encountered when processing massive binary asset downloads via raw HTTP response pipes versus Base64 encoding schemas inside REST payloads.",
+        "How do Virtual/Cloud-native scaling constraints (such as AWS API Gateway timeout thresholds, Lambda integration limits, or Kubernetes ingress controller reload delays) alter enterprise API design principles?",
+        "Explain how compile-time type safety can be enforced on a polyglot microservice layer by using declarative API-first design models to automatically synthesize runtime client code libraries.",
+        "Detail how the HTTP Alternative Services (`Alt-Svc`) header maps runtime connections across protocol generations, focusing on how a REST engine transitions clients from HTTP/1.1 fallback loops to active QUIC pipes.",
+        "What is the precise purpose of standardizing API definitions using Richardson Maturity Model Level 3, and what are the exact performance and maintenance friction costs of achieving true hypermedia saturation?",
+        "Explain how a dynamic, self-healing API routing mesh can be configured from scratch using service discovery heartbeats and weighted canary deployment patterns to orchestrate blue-green traffic splits smoothly.",
+        "How do you profile high-throughput production REST infrastructures to isolate deep socket exhaustion states, thread synchronization contentions, and upstream I/O blockages using advanced diagnostic suites like eBPF, Wireshark packet dumps, and flame graphs?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "skill": "Node.js",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is Node.js and how does it differ from a browser-side JavaScript runtime?",
+        "Is Node.js single-threaded or multi-threaded?",
+        "What engine powers Node.js to execute JavaScript code?",
+        "What is npm and what is its primary purpose?",
+        "How do you import a module in Node.js using CommonJS syntax?",
+        "What is the purpose of the `package.json` file in a Node.js project?",
+        "What is the difference between `dependencies` and `devDependencies`?",
+        "What does the global `process` object provide in Node.js?",
+        "How do you read environment variables inside a Node.js script?",
+        "What is the purpose of the `fs` core module?",
+        "Explain the difference between synchronous and asynchronous functions in the core modules (e.g., `fs.readFileSync` vs `fs.readFile`).",
+        "What is the role of the `path` module?",
+        "What are some of the global objects available in Node.js that are not available in browser JavaScript?",
+        "How do you handle unhandled exceptions globally to prevent a Node.js process from crashing immediately?",
+        "What is Express.js and what role does it play in the Node.js ecosystem?",
+        "How do you install a specific package globally using npm?",
+        "What is the purpose of the `node_modules` folder?",
+        "How do you terminate a running Node.js process programmatically?",
+        "What is a callback function and why is it heavily used in Node.js?",
+        "What does the `module.exports` statement do?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "question": [
+        "Explain the Node.js Event Loop architecture and name its primary phases.",
+        "What is the difference between `process.nextTick()` and `setImmediate()`?",
+        "What are Streams in Node.js? Differentiate between Readable, Writable, Duplex, and Transform streams.",
+        "What is the purpose of the `EventEmitter` class and how do you implement custom events?",
+        "Explain the concept of Middleware in an Express.js application framework.",
+        "What is the difference between CommonJS (`require`) and ES Modules (`import`/`export`) in Node.js?",
+        "How do you handle backpressure when working with writable streams in Node.js?",
+        "What is the purpose of the `cluster` module and how does it implement horizontal scaling on a single machine?",
+        "Explain how the `Buffer` class manages binary data and raw memory allocation.",
+        "What is the difference between using `fork()` vs `spawn()` vs `exec()` from the `child_process` module?",
+        "How do you properly manage asynchronous code error propagation when using Promises or `async/await` in middleware loops?",
+        "What is the purpose of the `package-lock.json` file and why should it be committed to version control?",
+        "Explain how connection pooling works when interfacing a Node.js backend with a relational database engine.",
+        "What are Worker Threads (`worker_threads` module) and when should you use them instead of the `cluster` module?",
+        "How do you read a massively large file (e.g., 10GB) in Node.js without exceeding memory limits?",
+        "What is the purpose of the `util.promisify()` utility function?",
+        "Explain how CORS (Cross-Origin Resource Sharing) is configured in a Node.js HTTP server application.",
+        "What is the difference between `http.createServer()` and an Express app instance under the hood?",
+        "How can you profile a Node.js application memory footprint to detect garbage collection performance bottlenecks?",
+        "What is the purpose of the `crypto` core module, and how do you securely hash passwords with it?"
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "question": [
+        "Detail the exact low-level integration between the V8 engine, the libuv C library, and the Node.js C++ bindings loop.",
+        "Explain the internal task scheduling prioritization differences between the Macro/Microtask queue, Libuv Thread Pool tasks, and Network I/O poll phase bindings.",
+        "How do you debug complex Node.js memory leaks using heap dumps (`v8.getHeapSnapshot()`) and Chrome DevTools allocation timelines?",
+        "Detail the structural conditions under which Node.js defaults to spawning 4 worker threads in the libuv thread pool, and how to scale it via environment variables.",
+        "Explain the architectural patterns of designing a zero-downtime rolling reload cluster orchestration system using native process signals.",
+        "How does the Node.js runtime handle the V8 Isolate mechanism when parallelizing tasks inside independent Worker Threads?",
+        "Explain how strict execution context boundary layers are securely managed using the `async_hooks` or `AsyncLocalStorage` APIs across independent asynchronous request lifecycles.",
+        "What is the internal design difference in high-throughput network stream processing when writing custom Duplex streams vs utilizing pipeline operators (`stream.pipeline`)?",
+        "Detail how the Node.js module loading caching algorithm evaluates circular dependencies across complex nested directory topologies.",
+        "How would you integrate a low-level C++ addon utilizing N-API into a Node.js production service layer safely?",
+        "Explain how garbage collection tracking markers (like Scavenge and Mark-Sweep phases) behave differently when dealing with Node.js external buffers vs standard internal heap allocations.",
+        "How do you mitigate security vulnerabilities associated with prototype pollution attacks when parsing untrusted JSON data payloads in raw Node servers?",
+        "Detail the TCP socket memory management mechanics when handling tens of thousands of concurrent long-lived WebSockets inside a single Node.js runtime process.",
+        "Explain the architectural code compilation trade-offs when compiling Node.js targets into single executable applications (SEAs).",
+        "How do you achieve optimal CPU cache locality performance optimizations when manipulating raw binary protocol frames via typed arrays and nested DataViews?",
+        "Explain how Node.js manages Keep-Alive socket lifecycles at the `http.Agent` configuration level to maximize microservice connection reusability.",
+        "How does the native ESM loader resolve conditional exports maps inside custom package definitions without breaking internal fallback imports?",
+        "Detail how backpressure triggers dynamic internal kernel socket read/write buffer stalls when piping a readable file socket stream into a network socket output.",
+        "Explain how the `perf_hooks` API allows developers to monitor structural event loop delay markers alongside garbage collection durations inside custom metrics pipelines.",
+        "What are the precise behavioral synchronization changes when executing atomic shared memory mutations via `SharedArrayBuffer` structures across multiple Node worker environments?"
+      ]
+    }
+  ]
+}

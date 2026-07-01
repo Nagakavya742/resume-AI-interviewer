@@ -1,0 +1,83 @@
+{
+  "skill": "MongoDB",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is MongoDB, and how does a NoSQL document database differ fundamentally from a relational database?",
+        "What is BSON, and how does it extend the capabilities of standard JSON within MongoDB?",
+        "How do you create a new database and a new collection using the MongoDB Shell (`mongosh`)?",
+        "Explain the purpose and unique structural properties of the automatic `_id` field in every MongoDB document.",
+        "What is the difference between `insertOne()` and `insertMany()` methods when adding data?",
+        "How do you retrieve all documents from a collection, and how can you format the output to be human-readable?",
+        "What is the purpose of the `find()` method query filter parameter, and how do you match exact field values?",
+        "How do you use field projection in a `find()` query to return only specific fields and exclude others?",
+        "What is the difference between the `$set` and `$unset` field update operators?",
+        "How do `updateOne()`, `updateMany()`, and `replaceOne()` differ in execution behavior?",
+        "How do you remove a single document vs multiple documents from a collection?",
+        "What are the basic comparison query operators in MongoDB (e.g., `$gt`, `$lt`, `$gte`, `$lte`, `$ne`)?",
+        "How do you sort query results in ascending or descending order using the `sort()` method?",
+        "What is the purpose of the `limit()` and `skip()` methods when implementing basic data pagination?",
+        "How do you check for the existence of a specific field within documents using the `$exists` operator?",
+        "What is a capped collection in MongoDB, and what are its primary operational limitations?",
+        "How do you count the total number of documents in a collection that match a specific filter query?",
+        "What is the difference between embedding documents (denormalization) and referencing documents (normalization) at a basic level?",
+        "How do you create a simple single-field index to improve read query performance?",
+        "What is the purpose of the `drop()` method, and what happens to associated indexes when a collection is dropped?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "questions": [
+        "What is the structural and behavioral difference between an embedded document model and a normalized reference model using `$lookup`?",
+        "Explain how the MongoDB Aggregation Framework works. Differentiate between `$match`, `$group`, and `$project` stages.",
+        "What is the difference between a Compound Index and a Single-Field Index in terms of query selectivity and field ordering?",
+        "How does a `Text Index` work internally in MongoDB? Explain stemming, tokenization, and search weight resolutions.",
+        "What is the operational significance of using the `explain()` method, and how do you differentiate between `COLLSCAN` and `IXSCAN` execution plans?",
+        "What is the purpose of a TTL (Time-To-Live) index, and what are the rules governing its background deletion execution threads?",
+        "Explain the architectural mechanics of a MongoDB Replica Set, focusing on how primary election cycles and heartbeat configurations behave.",
+        "What is the write concern configuration (`w`, `j`, `wtimeout`), and how does it alter data durability vs write performance latency?",
+        "What are MongoDB Partial Indexes and Sparse Indexes, and how do they optimize storage footprints compared to standard indexes?",
+        "Explain how to safely perform atomic array mutations using deep modifiers like `$push`, `$pull`, `$addToSet`, and positional filters (`$`) or (`$[identifier]`).",
+        "What is the purpose of the `$facet` aggregation stage, and how does it execute parallel processing pipelines over a single input document set?",
+        "What is the difference between read preferences like `primary`, `primaryPreferred`, `secondary`, and `secondaryPreferred` in distributed cluster applications?",
+        "Explain the concept of an 'Upsert' operation during updates, and what specific transactional behaviors manifest if matching documents do not exist.",
+        "What is a covered query in MongoDB, and how do you design your query and index paths so that the execution completely bypasses fetching from documents?",
+        "What are Change Streams in MongoDB, and how do they leverage the internal OpLog architecture to enable real-time event-driven applications?",
+        "Explain how MongoDB handles document growth and internal storage page re-allocations within the WiredTiger storage engine layout.",
+        "What is the difference between a `Unique Index` constraint behavior on a missing field vs an explicitly null field within a collection?",
+        "What is the purpose of the `$expr` operator, and how does it allow you to construct complex queries that compare two fields within the same document?",
+        "Explain the structural difference between shallow cloning a collection using standard manual cursors and executing a server-side `$out` aggregation stage query.",
+        "What is the 'Idempotency Problem' in distributed MongoDB writes, and how do retryable writes mitigate connection dropouts safely?"
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "questions": [
+        "Explain the internal mechanics of the WiredTiger Storage Engine memory architecture, highlighting the differences between the clean/dirty page cache eviction loops, lookaside tables, and checkpointing stages.",
+        "Detail the operational routing workflow of a MongoDB Sharded Cluster deployment, focusing on how `mongos`, the Config Database, chunk splitting, and active balancer migrations handle high-volume distributed writes.",
+        "How do the causal consistency guarantees, read concerns (`local`, `majority`, `linearizable`), and write concerns coordinate under the hood to prevent dirty reads and phantom updates during network partition splits?",
+        "Explain the architectural differences and internal lock management characteristics when performing large-scale multi-document ACID transactions vs leveraging local document atomic operations.",
+        "How do complex index configurations like Multikey Indexes on multi-dimensional nested arrays interact with index bounds intersection optimizations and index key generation size limits?",
+        "What is the operational execution overhead of the WiredTiger ticket allocation model (`wiredTiger.concurrentTransactions`), and how do you diagnose read/write ticket starvation under severe thread concurrency drops?",
+        "Detail how the aggregation query planner optimizes execution sequences under the hood, focusing on stage-pushdowns, index utilization blocks inside `$lookup`, and slot-based query execution (SBE) compilation optimizations.",
+        "What is MongoDB Atlas Search, how do Lucene-backed indexes synchronize in real time with the primary database nodes via change stream wrappers, and what are the specific memory and latency failure domains?",
+        "Explain how the server-side JavaScript execution engine (`$where` or custom map-reduce modules) operates regarding isolation, global locks, and why modern architectures strictly deprecate it for aggregation equivalents.",
+        "How do client-side field-level encryption (CSFLE) mechanisms enforce cryptographic data security at the driver level before data hits the transport layer, and how does it impact complex index search functionality?",
+        "Explain the precise performance degradation profiles and internal locking penalties encountered when running structural schema validations using JSON Schema rules on high-throughput write endpoints.",
+        "How does the dynamic data placement tiering engine (Online Archive / Time-Series collections) manage automated compression bucket adjustments, row-to-columnar data layouts, and meta-field index routing under the hood?",
+        "What are advanced custom collation configurations, and how do they alter internal index binary comparison sorting mechanisms across multi-lingual enterprise internationalized datasets?",
+        "Explain the low-level serialization penalties, network overhead transformations, and BSON parsing limits encountered when transporting and parsing massive nested data models near the strict 16MB document boundary limit.",
+        "How do Virtual/Cloud-native infrastructure constraints (like EBS volume IOPS throttling, Kubernetes volume attachments, or spot instance termination signals) alter replica set step-down workflows and sync catch-up windows?",
+        "Explain how to maintain compile-time type safety across a distributed node application using strict ODM frameworks like Mongoose or Native Ts types, focusing on generic mapping overrides for dynamically computed aggregation fields.",
+        "Detail how the local OpLog (`local.oplog.rs`) rolling cap size constraints impact replica set initial sync processes, and how to programmatically recover a node that has fallen off the primary log horizon boundary.",
+        "What is the exact purpose of index building state coordinates (`commitQuorum`), and how do rolling background index creations coordinate across primary and secondary nodes without blocking ongoing application traffic patterns?",
+        "Explain how a dynamic multi-tenant database partitioning strategy can be designed from scratch by dynamically changing client connection pool routing structures or dynamically resolving sharding hash keys at runtime.",
+        "How do you profile high-throughput production MongoDB clusters to isolate page cache faults, long-running write locks, and memory inflation using diagnostic metrics from ServerStatus, database profiler logs, and FTDC (Full Time Diagnostic Data Capture) files?"
+      ]
+    }
+  ]
+}

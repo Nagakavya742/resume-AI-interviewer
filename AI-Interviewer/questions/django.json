@@ -1,0 +1,83 @@
+{
+  "skill": "Django",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is Django, and what does it mean that it follows the MVT (Model-View-Template) architecture?",
+        "How do you start a new Django project and create a new application within it?",
+        "What is the purpose of the `settings.py` file in a Django project?",
+        "Explain the role of the `urls.py` file and how routing works fundamentally in Django.",
+        "What are Django Migrations, and which commands are used to create and apply them?",
+        "What is the purpose of Django Models, and how do they map to database tables?",
+        "How do you create a superuser in Django to access the built-in admin interface?",
+        "What is the difference between `FBVs` (Function-Based Views) and `CBVs` (Class-Based Views)?",
+        "How do you pass context data from a Django view to a template?",
+        "What is the Django template language (DTL), and how do you use basic loops and conditionals in it?",
+        "What is the purpose of the `wsgi.py` and `asgi.py` files in a Django project layout?",
+        "How do you register a model with the Django Admin site so it can be managed via the UI?",
+        "What is the difference between the `charfield` and `textfield` in Django models?",
+        "How do you handle static files (like CSS, JavaScript, and images) in a development environment?",
+        "What is the purpose of the `__str__()` method in a Django model class?",
+        "How do you retrieve a single record vs multiple records from a database using Django's ORM?",
+        "What does the `csrf_token` template tag do, and why is it required in Django POST forms?",
+        "What is the function of the `RequestContext` or the request object inside a view function?",
+        "How can you redirect a user to a different URL or named route inside a view handler?",
+        "What is the purpose of the `apps.py` file inside a standard Django app directory?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "questions": [
+        "What is the structural difference between an abstract base class, multi-table inheritance, and proxy models in Django?",
+        "Explain how Django Middleware works. How do you implement a custom middleware class with `process_request` or `__call__`?",
+        "What is the difference between `select_related` and `prefetch_related` in terms of performance and database queries?",
+        "How does Django’s ORM handle transactions, and how do you use the `transaction.atomic` decorator or context manager?",
+        "What is the significance of overriding the `save()` method on a model vs using pre-save/post-save signals?",
+        "What is the purpose of Django Forms and ModelForms, and how do you implement custom validation logic using `clean_<fieldname>()`?",
+        "Explain the concept of Generic Class-Based Views (e.g., `ListView`, `DetailView`) and how to override their contextual hook methods.",
+        "What is the difference between `F expressions` and `Q objects` when constructing advanced ORM queries?",
+        "What are custom Managers and QuerySets in Django, and how do you implement them to modify default query behavior?",
+        "Explain how Django manages user authentication, sessions, and password hashing under the hood.",
+        "What is the purpose of the `django.contrib.auth` system, and how do you extend or swap the default User model cleanly?",
+        "What is the difference between Django’s internal cache backends (Memcached, Redis, Database, Local-memory)?",
+        "Explain the workflow of handling user-uploaded media files securely, differentiating them from static assets in production.",
+        "What is a race condition in Django’s ORM, and how can it be mitigated using `select_for_update()`?",
+        "How do you implement custom template tags and filters inside a Django application?",
+        "Explain how the Django Rest Framework (DRF) integrates with standard Django to convert models into RESTful APIs using Serializers.",
+        "What is the difference between `SessionAuthentication`, `BasicAuthentication`, and `TokenAuthentication` in DRF architectures?",
+        "What is the purpose of context processors in Django, and how do you write a custom one to expose global variables to all templates?",
+        "Explain how to safely run asynchronous code or non-blocking logic in Django using Django Channels or Celery task workers.",
+        "What is the 'N+1 Query Problem' in inheritance or relationships, and how do you debug it using tools like Django Debug Toolbar?"
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "questions": [
+        "Explain the internal mechanics of the Django Request/Response lifecycle, highlighting the exact sequence in which middleware, URL resolvers, views, and template engines execute.",
+        "Detail the operational workflow of Django’s ORM compiler, focusing on how abstract syntax trees of QuerySets are translated into raw SQL database Dialects.",
+        "How do the evaluation properties of a Django QuerySet (lazy evaluation, caching mechanisms, slicing) establish specific performance implications during high-volume database reads?",
+        "Explain the architectural differences and memory management patterns when structuring dynamic multi-tenancy at the ORM layer using separate databases vs shared databases with schema isolation.",
+        "How do complex database aggregations and annotations using `Subquery`, `OuterRef`, and Window functions alter the under-the-hood SQL generation profile in Django?",
+        "What is Django’s signal dispatcher system execution overhead, and how do you prevent ghost memory leaks and import loops caused by improperly configured receivers?",
+        "Detail how the Django dynamic application loading subsystem (`apps.populate()`) operates during the initialization handshake, focusing on registry lock-steps and model validation states.",
+        "What is Django Rest Framework (DRF) Serializer optimization, how do you dynamically instantiate fields to bypass performance degradation on deeply nested relations, and what are the security trade-offs?",
+        "Explain how the ASGI engine implementation in Django 4/5 orchestrates high-throughput coroutine connection loops for HTTP and WebSockets without stalling the underlying WSGI workers.",
+        "How do custom database routers (`DATABASE_ROUTERS`) enforce strict read/write routing configurations across master-slave database clusters, and how do they alter automated model migration assignments?",
+        "Explain the difference between deep copying, shallow instantiation, and forcing updates via `update_fields` inside overridden model save methods in highly concurrent transaction pipelines.",
+        "How does the Django authentication backend framework orchestrate complex multi-factor or external OAuth2/SAML authentication pipeline chains via custom enterprise backend overrides?",
+        "What are Django Form wizard structures and advanced dynamic formsets, and how do they restrict data state leakage across multi-step session architectures?",
+        "Explain the low-level serialization differences and computational overhead changes when utilizing DRF's `ModelSerializer` versus designing custom hypermedia or compiled serializers for high-volume JSON streams.",
+        "How do Virtual/Cloud-native scaling constraints (like container termination signals or serverless cold starts) alter how you handle persistent database pooling via `CONN_MAX_AGE` or application warm-up checks?",
+        "Explain how Type Safety can be maintained across a major Django architecture using tools like `django-stubs` (mypy), specifically handling dynamically synthesized ORM fields and manager return values.",
+        "Detail how the Django template compilation engine parses, tokens, and caches compiled nodes at runtime, and how to write highly predictable custom template nodes to assist compilation passes.",
+        "What is the purpose of Django's internal file storage API subsystem (`Storage`), and how do you design a custom, fail-safe, stream-backed remote engine bypassing local disk constraints?",
+        "Explain how a dynamic decorator pattern or conditional middleware interceptor works under the hood to power sophisticated multi-layered AB testing and feature flagging engines directly on top of Django's WSGI layers.",
+        "How do you profile high-throughput Django applications to isolate database locks, middleware overhead, and object allocation churn using advanced tools like Silk, cProfile, and database execution plan maps (EXPLAIN ANALYZE)?"
+      ]
+    }
+  ]
+}

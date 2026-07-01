@@ -1,0 +1,83 @@
+{
+  "skill": "C++",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is C++ and how does it differ from C?",
+        "What is a class and an object in C++?",
+        "Explain the concept of method overloading.",
+        "What is the purpose of the 'cin' and 'cout' streams?",
+        "What is a constructor and when is it executed?",
+        "What does the 'new' and 'delete' operators do?",
+        "What is the purpose of the 'std' namespace?",
+        "What is a reference variable in C++ and how does it differ from a pointer?",
+        "Explain the purpose of the 'this' pointer.",
+        "What are the access specifiers available in C++?",
+        "What is a destructor and what is its naming convention?",
+        "How do you declare a constant variable or method in C++?",
+        "What is an inline function?",
+        "What is the function of the 'break' and 'continue' statements in C++ loops?",
+        "How do you define a structure in C++ and how does it differ from a class?",
+        "What is the purpose of the 'scope resolution operator' (::)?",
+        "What is the standard template library (STL) in brief?",
+        "How do you handle exceptions using try-catch blocks in C++?",
+        "What is the significance of the main() function return value?",
+        "How do you prevent a class from being inherited in C++11?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "question": [
+        "What is the difference between copy constructor and assignment operator?",
+        "Explain the concept of virtual functions and runtime polymorphism.",
+        "What is an abstract class and how do you create one in C++?",
+        "What is the Diamond Problem in multiple inheritance and how is it resolved using virtual inheritance?",
+        "Explain the concept of RAII (Resource Acquisition Is Initialization).",
+        "What are smart pointers? Explain the differences between unique_ptr, shared_ptr, and weak_ptr.",
+        "What is the difference between shallow copy and deep copy in C++ objects?",
+        "Explain the purpose and mechanics of operator overloading.",
+        "What are templates in C++? Explain function templates and class templates.",
+        "What is the difference between `std::vector::reserve()` and `std::vector::resize()`?",
+        "What is a friend class or friend function, and when should it be used?",
+        "Explain the significance of the 'explicit' keyword in constructors.",
+        "What is the difference between compile-time polymorphism and runtime polymorphism?",
+        "How do object slicing and object copy interact when passing derived objects by value?",
+        "What are lambda expressions in C++11 and how do they capture local variables?",
+        "What is the purpose of 'std::move' and how does it relate to rvalue references?",
+        "What is the difference between `std::map` and `std::unordered_map` in terms of performance and data structures?",
+        "Explain the use and meaning of the 'mutable' keyword.",
+        "What is a memory leak in C++ and how do modern standards help avoid it?",
+        "What is the purpose of the `constexpr` specifier introduced in C++11?"
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "question": [
+        "Explain the internal implementation of virtual functions using vtables (Virtual Tables) and vptrs (Virtual Pointers).",
+        "What is the Rule of Three, Rule of Five, and Rule of Zero in C++ resource management?",
+        "What is Template Metaprogramming (TMP), and how can it be used to perform computations at compile time?",
+        "Explain SFINAE (Substitution Failure Is Not An Error) and how `std::enable_if` utilizes it.",
+        "What are rvalue references (`&&`) and how do they enable Move Semantics and Perfect Forwarding via `std::forward`?",
+        "Explain the C++ memory model, atomic operations, and the differences between memory orders like `memory_order_seq_cst` and `memory_order_relaxed`.",
+        "What is undefined behavior (UB) in C++? Provide examples involving strict aliasing, pointer arithmetic, and uninitialized data.",
+        "How does the compiler handle template instantiation, and what is the impact of the `extern template` declaration?",
+        "What are C++20 Concepts and Constraints, and how do they improve template design over traditional SFINAE?",
+        "Explain how the `std::variant` and `std::hold_alternative` work under the hood without dynamic allocation.",
+        "What are C++20 Coroutines? Explain the roles of the Promise object, Awaitable object, and Coroutine Handle.",
+        "How does dead-code elimination and Return Value Optimization (RVO/NRVO) affect destructor invocations?",
+        "Explain the layout of an object in memory under multiple and virtual inheritance scenarios, including offset pointer considerations.",
+        "What are alignment requirements (`alignof`, `alignas`), and how do they influence cache-line bouncing in multi-threaded environments?",
+        "How do you implement a custom memory allocator for an STL container like `std::vector` to optimize allocation performance?",
+        "What is placement new, where is it used, and how do you properly destroy an object created with it?",
+        "Explain the difference between strong structural typing and weak typing inside template non-type parameters in modern C++.",
+        "How do inline namespaces (`inline namespace`) assist in library versioning without breaking backwards compatibility?",
+        "What are the security and architectural vulnerabilities associated with using `volatile` for multi-threaded synchronization in C++?",
+        "Explain how exception handling constructs (like stack unwinding) impact performance at runtime when an exception is thrown versus when no exception occurs."
+      ]
+    }
+  ]
+}

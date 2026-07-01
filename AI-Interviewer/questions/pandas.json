@@ -1,0 +1,83 @@
+{
+  "skill": "Pandas (Data Analysis in Python)",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is Pandas and what are its two primary data structures?",
+        "How do you import the Pandas library using the standard convention?",
+        "How do you load a CSV file into a Pandas DataFrame?",
+        "What is the purpose of the `.head()` and `.tail()` methods?",
+        "How do you check the data types of all columns in a DataFrame?",
+        "How do you select a single column or multiple columns from a DataFrame?",
+        "What is the difference between the `.loc` and `.iloc` indexers?",
+        "How do you find the total number of rows and columns in a DataFrame?",
+        "How do you compute basic summary statistics (mean, min, max, etc.) for a DataFrame?",
+        "How do you filter rows in a DataFrame based on a conditional expression?",
+        "How do you drop a specific column or row from a DataFrame?",
+        "How do you rename columns in an existing DataFrame?",
+        "What method is used to count the occurrences of unique values in a specific column?",
+        "How do you sort a DataFrame by the values of a specific column?",
+        "How do you check for missing or null values in a DataFrame?",
+        "What is the function of the `.fillna()` method?",
+        "How do you create a new column calculated from existing columns?",
+        "How do you convert a Pandas column's data type to another type (e.g., float to int)?",
+        "How do you export a modified DataFrame back into a new CSV file?",
+        "What is the purpose of the `.reset_index()` method?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "questions": [
+        "Explain the `groupby` mechanics (Split-Apply-Combine) and provide a common aggregation example.",
+        "What is the difference between `.merge()`, `.join()`, and `pd.concat()` when combining data?",
+        "How does Pandas handle missing values during aggregation operations like `.sum()` or `.mean()`?",
+        "What is the difference between the `.apply()`, `.map()`, and `.applymap()` (or `.map` on DataFrames) methods?",
+        "How do you handle and eliminate duplicate rows in a DataFrame using Pandas?",
+        "Explain the concept of MultiIndexing (Hierarchical Indexing) and how to slice data within it.",
+        "How do you convert a column containing string dates into actual Python `datetime` objects?",
+        "What is the difference between a shallow copy and a deep copy of a DataFrame via `.copy()`?",
+        "How do you reshape a DataFrame from wide format to long format using `pd.melt()`?",
+        "How do you create a pivot table in Pandas using the `pd.pivot_table()` function?",
+        "What are categorical data types in Pandas, and how can they optimize memory utilization?",
+        "How do you filter a DataFrame rows by checking if column values exist within a specified list using `.isin()`?",
+        "Explain how string manipulation methods (like `.str.contains()` or `.str.replace()`) are vectorized in Pandas.",
+        "What is a `SettingWithCopyWarning`, why does it happen, and how do you resolve it?",
+        "How do you perform forward-filling (`ffill`) and backward-filling (`bfill`) to impute time-series data?",
+        "Explain the utility of the `.agg()` method when passing multiple custom statistical functions to a grouped object.",
+        "How do you compute rolling window statistics (e.g., a 7-day moving average) in Pandas?",
+        "What does the `.value_counts(normalize=True)` statement return?",
+        "How do you sample a random percentage of rows from a massive DataFrame?",
+        "Explain the performance differences between iterating over a DataFrame using a standard loop versus `.itertuples()` or `.iterrows()`."
+      ]
+    },
+    {
+      "id": 3,
+      "questions": [
+        "Detail the low-level architectural layout of the Pandas BlockManager and how it clusters identical dtypes in memory blocks.",
+        "Explain how Apache Arrow backends optimize modern Pandas string storage allocations compared to legacy NumPy object pointers.",
+        "How do you handle memory footprints exceeding available system RAM using chunking schemas within `pd.read_csv()` pipelines?",
+        "Explain how memory layout alignments impact performance when executing calculation matrices on Boolean masks versus sparse arrays.",
+        "Detail the exact index lookup mechanics of standard HashIndexes versus monotonic IntervalIndexes during range evaluation loops.",
+        "How do you construct a custom evaluation pipeline using `.pipe()` to execute decoupled state transitions without copying intermediate blocks?",
+        "Explain how the execution profile of method chaining changes when modifying in-place parameters versus utilizing functional memory wrappers.",
+        "Detail how Pandas resolves partial string indexing heuristics across complex DatetimeIndexes containing non-standard frequency offsets.",
+        "What is the underlying computational complexity differences between sorting a highly fragmented multi-indexed matrix versus flattening its index bounds?",
+        "Explain the optimization trade-offs of leveraging numba or cython execution engines inside specialized custom rolling aggregation windows.",
+        "How does the `.query()` parser evaluate conditional string expressions under the hood using NumExpr compared to native Boolean indexing?",
+        "Detail how asymmetric alignments impact mathematical operations when computing alignment series on data spaces missing mutual keys.",
+        "Explain the precise metadata synchronization tracking requirements when utilizing CategoricalDtype codes across independent partitioned subsets.",
+        "How do you track and neutralize silent data mutations induced by views vs copies inside complex nested custom assignment transforms?",
+        "Explain how to construct a streaming window vector over out-of-core data systems using custom generator bridges with Pandas structures.",
+        "What are the precise behavioral changes in downstream type casting chains when configuring the modern nullable experimental integer dtypes?",
+        "Detail how the resample engine calculates offset boundaries when handling messy localized time-series vectors facing daylight savings transitions.",
+        "How do you profile a complex production Pandas pipeline to locate bottlenecks caused by frequent type casting or data expansion routines?",
+        "Explain how to optimize vectorized lambda logic by substituting low-level array primitives using `.to_numpy()` pointers directly.",
+        "Detail how memory fragmentation maps behave when executing recursive concatenations inside an application event loop, and provide a performant alternative pattern."
+      ],
+      "difficulty": "Hard"
+    }
+  ]
+}

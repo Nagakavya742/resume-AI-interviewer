@@ -1,0 +1,83 @@
+{
+  "skill": "Flask",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is Flask, and why is it classified as a microframework?",
+        "How do you initialize a basic Flask application and run a development server?",
+        "What is the purpose of the `@app.route()` decorator in Flask?",
+        "How do you define dynamic routes that accept parameters (e.g., `<int:user_id>`)?",
+        "What is the function of the `render_template()` function, and where should templates be stored by default?",
+        "How can you access incoming query parameters from a URL request in Flask?",
+        "What is the role of the `request` object, and how do you import it safely?",
+        "How do you handle different HTTP methods (like GET and POST) within a single view function?",
+        "How do you return a JSON response instead of HTML text from a Flask view?",
+        "What is the purpose of the `url_for()` function, and why is it preferred over hardcoding URLs?",
+        "How do you handle static assets like CSS, images, and JavaScript files in a Flask project layout?",
+        "What is the purpose of configuring a `SECRET_KEY` in a Flask application's environment configuration?",
+        "How does the standard session object (`session`) store data across multiple requests?",
+        "What command-line tool is used to run a Flask app from the terminal, and how do you activate debug mode?",
+        "How do you abort a request early and return a specific HTTP status code like 403 or 404?",
+        "What is the function of the `@app.errorhandler()` decorator?",
+        "How do you read incoming form data sent via a POST request in Flask?",
+        "What template engine does Flask use out of the box, and what are its basic syntax markers for variables and blocks?",
+        "How do you redirect a user to a different endpoint or external website inside a view function?",
+        "What is the difference between `g` and `session` objects regarding data persistence?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "questions": [
+        "What is the structural purpose of Flask Blueprints, and how do they help organize large-scale applications?",
+        "Explain how Flask utilizes Werkzeug's routing system and Context Local objects under the hood.",
+        "What is the operational difference between the Application Context and the Request Context in Flask?",
+        "How do you implement custom request hooks like `@app.before_request` and `@app.after_request`?",
+        "Explain the workflow of integrating a relational database with Flask using the Flask-SQLAlchemy extension.",
+        "How do you manage database schema changes and migrations in Flask using Flask-Migrate?",
+        "What is the purpose of the `current_app` proxy object, and when should you use it instead of importing `app`?",
+        "How do you securely handle user authentication, login states, and session protection using Flask-Login?",
+        "Explain how to configuration-protect a Flask app against Cross-Site Request Forgery (CSRF) using Flask-WTF.",
+        "What is the difference between standard cookie sessions in Flask and server-side sessions using an extension like Flask-Session?",
+        "How do you create a custom template filter in Jinja2 and register it inside a Flask application?",
+        "Explain how Flask handles file uploads, including safeguarding filenames to prevent directory traversal attacks.",
+        "How do you configure Cross-Origin Resource Sharing (CORS) rules globally or on specific routes using Flask-CORS?",
+        "What are custom URL converters in Flask, and how do you implement one to match complex route pattern parameters?",
+        "How do you orchestrate automated unit and integration testing workflows using Flask's built-in `test_client()`?",
+        "Explain the performance implications of deploying Flask with a WSGI server like Gunicorn or uWSGI versus using the built-in development server.",
+        "How do you pass application configuration properties cleanly across multiple runtime environments (Development, Testing, Production)?",
+        "What is the purpose of the `teardown_appcontext` hook, and how does it prevent database connection leaks?",
+        "How do you handle long-running, asynchronous background tasks in a Flask architecture using Celery and Redis?",
+        "Explain the 'N+1 Query Problem' when using Flask-SQLAlchemy relationships, and how to fix it using lazy loading configurations."
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "questions": [
+        "Explain the internal mechanics of Flask’s Request Dispatching pipeline, highlighting how Werkzeug maps URLs to endpoints and executes middleware wrappers.",
+        "Detail the low-level threading architecture of Flask’s Context Local stack (`LocalStack` and `LocalProxy`), focusing on how isolation is guaranteed across concurrent threads or greenlets.",
+        "How do the evaluation properties of Werkzeug’s safe-routing mechanisms handle teardown signals and prevent memory leaks during unhandled exception occurrences under heavy loads?",
+        "Explain the architectural differences and state management constraints when deploying Flask horizontally using sticky sessions versus a completely stateless JWT architecture backed by a shared Redis cluster.",
+        "How do custom signal dispatchers using the `blinker` library inside Flask alter or decouple logging, auditing, and multi-tenant tracking flows without intercepting core controller layers?",
+        "What is the internal execution overhead of Flask-SQLAlchemy’s scoped session management, and how do you prevent ghost connection pool exhaustion in high-concurrency event-driven proxy servers?",
+        "Detail how the WSGI middleware wrapping process operates on a Flask instance level, focusing on how to intercept, mutate, or inject environment environments before they reach the Flask routing engine.",
+        "What is Flask extension optimization, how do you dynamically instantiate extensions using the `init_app` pattern to bypass circular dependency errors, and what are the architectural trade-offs?",
+        "Explain how the async capabilities introduced in modern Flask versions operate on top of traditional WSGI frameworks, and what the strict throughput limitations are when blending coroutines with synchronous route execution paths.",
+        "How do custom application factories configure dynamic configuration reloads across multi-tenant database routing systems without recycling the underlying OS processes?",
+        "Explain the difference between deep resource copying, execution-scope mocking, and lifecycle context isolation when executing parallel database integration tests against a shared test harness in Flask.",
+        "How does Flask's internal session serializer (SecureCookieSessionInterface) leverage its underlying cryptographic signing mechanisms to detect and reject tampered cookie data payloads?",
+        "What are advanced custom blueprints setups, and how do you configure sub-domain routing structures across multi-tenant enterprise architectures cleanly?",
+        "Explain the low-level serialization differences and computational overhead discrepancies when building a REST API using raw Flask responses versus adopting structured marshmallow schemas and Flask-RESTful components.",
+        "How do Virtual/Cloud-native scaling constraints (such as Kubernetes termination grace periods or serverless cold starts) alter how you handle application warm-up processes and database connection limits inside Flask?",
+        "Explain how strict Type Safety can be maintained across a major Flask architecture using tools like `mypy` and third-party data validation layers like Pydantic, handling dynamic attributes on proxies.",
+        "Detail how the Jinja2 template environment compiles nodes into bytecode at runtime, and how to configure custom sandboxed environments to securely execute untrusted user-submitted template logic.",
+        "What is the purpose of Werkzeug's `TrustedHostWSGIMiddleware`, and how do you design a custom fail-safe reverse proxy header sanitizer that thwarts advanced Host Header Injection vulnerabilities?",
+        "Explain how a dynamic application wrapper or runtime decorator pattern works under the hood to power real-time distributed tracing spans across asynchronous mesh infrastructures directly interfacing with OpenTelemetry and Flask.",
+        "How do you profile high-throughput Flask applications to isolate deep thread locking, template rendering lags, and heavy database query blocks using advanced tracing utilities like Py-Spy, cProfile, and Werkzeug's built-in profiler panels?"
+      ]
+    }
+  ]
+}

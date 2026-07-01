@@ -1,0 +1,83 @@
+{
+  "skill": "Git",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is Git, and how does a distributed version control system differ from a centralized one?",
+        "How do you initialize a brand new local repository, and how do you clone an existing remote repository?",
+        "What is the difference between the Working Directory, the Staging Area (Index), and the Local Repository?",
+        "How do you check the current status of your files and view the commit history log?",
+        "What is the purpose of the `git add` command, and how do you stage all modified files at once?",
+        "How do you record staged changes into the repository history using `git commit`, and what makes a good commit message?",
+        "What is the function of a `.gitignore` file, and how do you specify files or directories to be ignored?",
+        "How do you create a new branch, and how do you switch between different branches in Git?",
+        "What is the difference between `git push` and `git pull` when interacting with a remote repository?",
+        "How do you rename or delete a file in a way that Git tracks the change automatically?",
+        "What is a 'remote' in Git, and how do you view, add, or change the URL of a remote named 'origin'?",
+        "How do you compare changes between your working directory and the staging area using `git diff`?",
+        "What is a 'detached HEAD' state in Git, and how does it typically happen?",
+        "How do you undo uncommitted changes in a specific file to restore its state to the last commit?",
+        "What is the difference between `git rm` and `git rm --cached`?",
+        "How do you create a snapshot tag (like `v1.0.0`) and view existing tags in your repository?",
+        "What is the purpose of the `git config` command, and how do you set your global username and email?",
+        "How do you temporarily save uncommitted modifications without making a formal commit so you can work on another task?",
+        "What is a merge conflict, and what visual markers does Git insert into a file when a conflict occurs?",
+        "How do you see who modified each line of a specific file and when the modification took place?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "questions": [
+        "What is the structural and behavioral difference between merging (`git merge`) and rebasing (`git rebase`) a branch?",
+        "Explain how the Git storage model works under the hood. Differentiate between Blobs, Trees, Commits, and Annotated Tags.",
+        "What is the difference between `git fetch` and `git pull` in terms of internal execution and branch tracking?",
+        "How does Git identify content tracking? Explain the role of SHA-1 hashing and content-addressable storage keys.",
+        "What is the structural significance of the `.git/` folder? Detail the purpose of the `HEAD`, `config`, `refs/`, and `objects/` components.",
+        "What is the purpose of `git reset`, and how do `--soft`, `--mixed`, and `--hard` flags alter the index and working directory?",
+        "Explain the concept of Garbage Collection in Git and how the `git gc` and `git prune` commands behave.",
+        "What is the difference between a Fast-Forward merge and a Three-Way merge, and how do you force a merge commit using `--no-ff`?",
+        "What are Git Hooks, and how can you implement a pre-commit hook to automate code linting or test executions?",
+        "Explain the different ways to rescue a deleted branch or lost commits using the reference log utility (`git reflog`).",
+        "What is the purpose of the `git cherry-pick` command, and how does it selectively apply specific commits across branches?",
+        "What is the difference between `git revert` and `git reset` when managing changes that have already been pushed to a shared remote?",
+        "Explain the structural workflow of managing multi-repository dependencies or embedding repositories using `git submodule` vs `git subtree`.",
+        "What is a dangling commit or a dangling blob in Git, and how can they occur during interactive rebase operations?",
+        "What is an Interactive Rebase (`git rebase -i`), and how do commands like `squash`, `reword`, `fixup`, and `drop` modify history?",
+        "Explain the concept of tracking branches and upstream configurations. How do you link a local branch to a specific remote branch?",
+        "What is the difference between `git stash pop` and `git stash apply`, and how do you manage multiple stashes using the stash list?",
+        "What is the purpose of the `git clean` command, and how do you run it safely to remove untracked files without losing important data?",
+        "Explain how to locate the exact commit that introduced a bug into a large codebase using the binary search framework `git bisect`.",
+        "What is the 'Three-Way Merge' matrix calculation, and how does Git use a common ancestor (Merge Base) to resolve automated branch merging?"
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "questions": [
+        "Explain the internal graph mechanics of a Git commit directed acyclic graph (DAG), highlighting how parent pointers, tree graph nodes, and cryptographic delta compression structures resolve merge bases.",
+        "Detail the low-level operational workflow of Git packfiles and index structures (`.pack` and `.idx`), focusing on sliding-window compression algorithms and thin-pack network transfers.",
+        "How do the Git configuration index formats (like index v2, index v4, or sparse indexes) establish read/write scalability optimizations when handling repositories containing millions of files?",
+        "Explain the architectural differences, structural performance trade-offs, and ref-locking mechanisms when scaling Git server infrastructures using loose ref directories versus packed-refs files or custom pluggable database backends like reftable.",
+        "How do complex merge strategies (such as the default `ort` engine or historical `recursive` strategy) handle rename detection heuristics, directory-file conflicts, and criss-cross merge anomalies under heavy branch divergence?",
+        "What is the internal execution overhead of executing a shallow clone (`--depth`) or partial clone (`--filter`), and how do dynamic object negotiation and promisor remote connections behave during subsequent fetch pipelines?",
+        "Detail how the Git object parsing pipeline maps, decompresses, and reads loose objects out of memory via zlib, and how to programmatically inject corrupted loose blobs or manipulate tree hashes using low-level plumbing commands like `git hash-object` and `git mktree`.",
+        "What is a commit-graph file format modification, how does it accelerate reachability queries and generation-number checks during topological sorting executions, and what are its exact storage costs?",
+        "Explain how the Git network transfer protocols (Protocol v1 vs Protocol v2) orchestrate packfile negotiation loops, capability advertisements, and reference filter operations over SSH or HTTP smart-transports.",
+        "How do you securely implement global enterprise repository governance configurations using advanced attribute file matching (`.gitattributes`), explicit clean/smudge filters, and custom end-of-line (`crlf`) normalization matrices?",
+        "Explain the precise performance degradation profiles and data isolation risks encountered when configuring multi-worktree environments (`git worktree`) across active submodules or shared shared-object storage setups.",
+        "How does Git's signature verification subsystem validate cryptographic commit integrity, and how do you orchestrate automated commit signing workflows using PGP, SSH, or S/MIME keys via custom corporate certificate authorities?",
+        "What are advanced large file storage management solutions (like Git LFS), how do pointer file abstractions intercept the local checkout/checkin lifecycle phases using filter hooks, and what are the remote object API failure domains?",
+        "Explain the low-level serialization differences, commit history rewriting speed metrics, and object metadata mutation rules when executing large-scale repository cleanup pipelines using `git filter-repo` versus deprecated tools like `git filter-branch` or BFG Repo-Cleaner.",
+        "How do virtual file system abstractions (such as VFS for Git / Scalar) alter the underlying OS-level filesystem system calls, cache layers, and index invalidation loops to handle multi-gigabyte monolithic repository scales safely?",
+        "Explain how strict history linearization, branch protections, and semantic automated versioning setups can be strictly enforced at a remote hosting layer using advanced server-side `pre-receive` and `post-receive` update hook controls.",
+        "Detail how the Git patch processing engine converts object diff blocks into text streams (`git format-patch`), and how the email-driven ingestion engine (`git am`) recreates commit states while preserving original author identity contexts.",
+        "What is the purpose of the Git namespaces configuration option (`GIT_NAMESPACE`), and how do you leverage it inside automated multi-tenant CI/CD orchestration clusters to host isolated references under a single shared hardware repository container?",
+        "Explain how a dynamic commit hook wrapper or server-side policy engine works under the hood to block secrets injection, credential leakage, and non-compliant dependency tree path combinations prior to repository write integration approvals.",
+        "How do you profile and diagnose severe latency spikes, memory exhaustion, and I/O lock contentions in giant production Git clusters or automated runners using advanced debugging environment variables (`GIT_TRACE`, `GIT_TRANSFER_TRACE`, `GIT_PERFORMANCE_TRACE`), Perf, and low-level object counting audits?"
+      ]
+    }
+  ]
+}

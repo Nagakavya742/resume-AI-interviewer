@@ -1,0 +1,83 @@
+{
+  "skill": "PostgreSQL",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is PostgreSQL, and what does it mean that it is an object-relational database management system (ORDBMS)?",
+        "How do you connect to a PostgreSQL database instance using the `psql` command-line interface?",
+        "What is the purpose of the `SERIAL` and `BIGSERIAL` data types in PostgreSQL table definitions?",
+        "Explain the difference between the `VARCHAR`, `CHAR`, and `TEXT` character data types in PostgreSQL.",
+        "How do you list all databases, all tables, and describe a specific table's schema using `psql` slash commands?",
+        "What is the purpose of the `RETURNING` clause in PostgreSQL `INSERT`, `UPDATE`, and `DELETE` statements?",
+        "How do you enforce a primary key constraint and a foreign key constraint during table creation?",
+        "What is the difference between `timestamp without time zone` (`TIMESTAMP`) and `timestamp with time zone` (`TIMESTAMPTZ`)?",
+        "How do you use the `LIMIT` and `OFFSET` clauses to implement basic result pagination?",
+        "What is the purpose of the `UUID` data type, and how do you generate a UUID automatically for a column?",
+        "How do you perform a case-insensitive pattern matching query in PostgreSQL using `ILIKE`?",
+        "What is the function of the `COALESCE` function, and how does it handle fallback values for nulls?",
+        "How do you import data from a CSV file directly into a PostgreSQL table using the `COPY` command?",
+        "What is the difference between a `DROP TABLE` command and a `TRUNCATE TABLE` command?",
+        "How do you add a new column to an existing table using the `ALTER TABLE` syntax?",
+        "What are the default port number and the default superuser name for a standard PostgreSQL installation?",
+        "How do you group query results using `GROUP BY` and filter those grouped segments using a `HAVING` clause?",
+        "What is the purpose of the `NOW()` function, and how is it used as a column default value?",
+        "How do you combine the result sets of two queries using `UNION` versus `UNION ALL`?",
+        "What is the purpose of the `pg_dump` utility program, and how do you back up a single database with it?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "questions": [
+        "What is the structural and performance difference between a standard B-Tree index and a GIN (Generalized Inverted Index) in PostgreSQL?",
+        "Explain how the Multi-Version Concurrency Control (MVCC) model coordinates concurrent transactions without explicit table locking.",
+        "What is the purpose of the `VACUUM` and `ANALYZE` commands, and why does PostgreSQL require a background autovacuum daemon?",
+        "Explain the operation of Window Functions. Differentiate between `ROW_NUMBER()`, `RANK()`, and `DENSE_RANK()` over partition bounds.",
+        "How do you store, query, and index semi-structured document payloads using the `JSONB` data type and containment operators (e.g., `@>`)?",
+        "What is the difference between the `READ COMMITTED`, `REPEATABLE READ`, and `SERIALIZABLE` transaction isolation levels in PostgreSQL?",
+        "Explain the concept of Common Table Expressions (CTEs), and how a `WITH RECURSIVE` query traverses hierarchical or graph data layouts.",
+        "What are Partial Indexes and Expression Indexes, and how do they optimize query optimization paths while minimizing storage footprints?",
+        "Explain how PostgreSQL handles write durability via Write-Ahead Logging (WAL), and what happens during crash recovery.",
+        "How do you handle upsert conflicts using the `ON CONFLICT (target) DO UPDATE / DO NOTHING` clause syntax safely?",
+        "What is a Materialized View in PostgreSQL, and how do you handle data updates using `REFRESH MATERIALIZED VIEW CONCURRENTLY`?",
+        "Explain the difference between explicit locking levels like `SELECT FOR UPDATE`, `SELECT FOR SHARE`, and `SELECT FOR KEY SHARE`.",
+        "What is the purpose of Table Partitioning (Declarative Partitioning), and how do you split massive datasets by `RANGE` or `LIST`?",
+        "How do you create a custom PL/pgSQL function or trigger procedure to enforce complex validation constraints before row mutations?",
+        "Explain how the PostgreSQL Query Planner uses statistics collected in `pg_statistic` to build execution cost estimates.",
+        "What is the difference between a Foreign Data Wrapper (FDW) and standard database replication links for multi-server querying?",
+        "How do you identify and kill long-running or blocked queries using the `pg_stat_activity` system catalog view?",
+        "Explain how to configure connection pooling parameters using external proxies like PgBouncer in session, transaction, or statement mode.",
+        "What is the significance of the `work_mem` configuration setting, and how does its misconfiguration cause disk-spilling sort operations?",
+        "How do you analyze a slow query using `EXPLAIN (ANALYZE, BUFFERS)`, and how do you differentiate between a sequential scan and an index scan?"
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "questions": [
+        "Explain the internal mechanics of the PostgreSQL Storage Engine page layout, highlighting the exact roles of tuple headers, line pointers, item pointers, and the Free Space Map (FSM).",
+        "Detail the low-level operational workflow of the write-ahead log (WAL) archiving subsystem, focusing on full-page writes, checkpoint triggers, and recovery boundary target synchronization.",
+        "How do the MVCC visibility rules, snapshot isolation states, and transaction status bits (`clog` or Commit Log) interact under the hood to handle Write Skew anomalies in Serializable isolation levels?",
+        "Explain the structural design differences, internal block split handling, and selectivity calculations between BRIN (Block Range Index), GiST, and GiST-extended space-partitioning (SP-GiST) indexes.",
+        "How do complex query executions behaviorally transform when processing Parallel Workers optimization steps, specifically regarding parallel sequential scans and parallel hash joins?",
+        "What is the exact internal execution overhead of Transaction ID (XID) wraparound, and how do you orchestrate emergency manual vacuuming operations before a database falls into read-only safety mode?",
+        "Detail how the Just-In-Time (JIT) compiler expression evaluation system optimizes complex runtime SQL execution paths, and how to diagnose JIT-induced latency overhead on short-lived queries.",
+        "What is the PostGIS extension framework, how does it alter the R-Tree index bounding box geometry evaluations under the hood, and what are its memory alignment constraints?",
+        "Explain how Logical Replication engine streams decode raw binary WAL logs into SQL-equivalent logical mutation sets, and how it resolves deep schema definition variations between replication nodes.",
+        "How do custom resource management limits like `shared_buffers`, `maintenance_work_mem`, and `max_wal_size` coordinate on a kernel level with OS page caches to prevent severe memory double-buffering?",
+        "Explain the precise lock escalation sequence and internal latch contention penalties encountered when running structural DDL updates on highly concurrent parent partition tables.",
+        "How does the PostgreSQL text search engine (`tsvector` and `tsquery`) parse lexemes, compile dictionaries, and evaluate ranking weights using GIN search paths under intense computational pressure?",
+        "What are advanced custom extensions development paradigms in PostgreSQL, and how do you write, compile, and safely register C-language user-defined functions (UDFs) bypassing standard memory protections?",
+        "Explain the low-level communication differences, state transitions, and connection lifecycle management behaviors of the PostgreSQL Frontend/Backend Protocol (v3.0) during pipeline execution cycles.",
+        "How do Virtual/Cloud-native storage architectures (like AWS Aurora PostgreSQL or Kubernetes cloud native volumes) abstract the WAL layer to split compute from storage while managing replica lag synchronization?",
+        "Explain how compile-time type safety can be enforced on a database schema migration layer using declarative object-relational mapping tools, while managing row visibility changes across asynchronous shadow table switches.",
+        "Detail how the hot-standby replication protocol processes read-only query workloads, focusing on how conflict resolutions handle WAL replay delays due to vacuuming on the primary node.",
+        "What is the precise purpose of the `pg_repack` extension utility framework, and how does it successfully rebuild bloated tables and indexes without requiring exclusive `ACCESS EXCLUSIVE` table-level locks?",
+        "Explain how a dynamic multi-tenant row-level security (RLS) configuration layer works under the hood to inject automated tenant identity filters directly into parsed query trees based on application context attributes.",
+        "How do you profile high-throughput production PostgreSQL instances to isolate lock waits, internal buffer contentions (`LWLock`), and disk I/O bottlenecks using advanced tool suites like `pg_stat_statements`, Perf, and Flame Graphs?"
+      ]
+    }
+  ]
+}

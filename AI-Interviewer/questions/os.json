@@ -1,0 +1,83 @@
+{
+  "skill": "Operating Systems (OS)",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is an Operating System, and what are its core responsibilities?",
+        "What is the difference between a process and a thread?",
+        "Explain the purpose of the Kernel in an operating system.",
+        "What is the difference between GUI (Graphical User Interface) and CLI (Command Line Interface)?",
+        "What is Virtual Memory, and why is it useful?",
+        "Explain the concept of multitasking in modern operating systems.",
+        "What is a device driver, and why is it necessary?",
+        "What is the difference between volatile and non-volatile memory?",
+        "What is a system call, and how does it act as an interface?",
+        "What is booting, and what happens during the POST (Power-On Self-Test) phase?",
+        "What is the purpose of the File Allocation Table (FAT) or NTFS in Windows?",
+        "Explain the difference between 32-bit and 64-bit operating systems.",
+        "What is Cache Memory, and how does it improve system performance?",
+        "What is a time-sharing operating system?",
+        "What is the purpose of the Task Manager or Activity Monitor?",
+        "What is the difference between a monolithic kernel and a microkernel?",
+        "What is a deadlock conceptually?",
+        "What is the function of the CPU scheduler?",
+        "What is the difference between primary storage and secondary storage?",
+        "What are environment variables, and how are they used by the OS?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "questions": [
+        "Explain the different states of a process lifecycle (New, Ready, Running, Waiting, Terminated).",
+        "What is Context Switching, and why is it considered an overhead?",
+        "Differentiate between Preemptive and Non-preemptive CPU scheduling algorithms.",
+        "How do Inter-Process Communication (IPC) mechanisms like pipelines, message queues, and shared memory work?",
+        "Explain the conditions required for a Deadlock to occur (Coffman Conditions).",
+        "What is the difference between Paging and Segmentation in memory management?",
+        "What is a Page Fault, and how does the operating system handle it?",
+        "Explain the concept of Thrashing in virtual memory and how it can be mitigated.",
+        "What are semaphores and mutexes? How do they differ in solving synchronization issues?",
+        "What is the Critical Section Problem, and what requirements must a solution satisfy?",
+        "Explain how the Banker's Algorithm is used for deadlock avoidance.",
+        "What is the difference between Internal Fragmentation and External Fragmentation?",
+        "Explain various page replacement algorithms like FIFO, LRU, and Optimal Page Replacement.",
+        "What is RAID (Redundant Array of Independent Disks)? Briefly explain RAID 0, RAID 1, and RAID 5.",
+        "How does a dual-mode operation (User Mode vs. Kernel Mode) protect the system?",
+        "What is a Translation Lookaside Buffer (TLB), and how does it speed up paging?",
+        "Explain the concept of spooling and how it differs from buffering.",
+        "What is a symbolic link (symlink) versus a hard link in file systems?",
+        "How does the OS manage disk scheduling using algorithms like FCFS, SSTF, and SCAN?",
+        "What is a Race Condition, and how can it be prevented using atomic operations?"
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "questions": [
+        "Detail the architectural mechanics of a Translation Lookaside Buffer (TLB) miss handler, comparing hardware-managed vs. software-managed page table walks.",
+        "Explain how modern kernels mitigate TLB shootdowns in symmetric multiprocessing (SMP) environments during heavy memory deallocation workflows.",
+        "Describe the exact low-level execution path of a CPU hardware interrupt from the assertion of the IRQ line to the execution of the Interrupt Service Routine (ISR), including context saving.",
+        "How do modern operating systems utilize Completely Fair Scheduler (CFS) red-black tree structures to guarantee scheduling latency boundaries?",
+        "Explain the structural and memory synchronization constraints of implementing lock-free data structures using Compare-And-Swap (CAS) loops to eliminate kernel-space spinlocks.",
+        "Detail the mechanical layout variations and architectural overhead profiles of Hierarchical, Inverted, and Hashed Page Tables in 64-bit virtual address architectures.",
+        "How does the Linux kernel implement Copy-On-Write (COW) optimization during a `fork()` system call, and what page-table permissions are altered to enforce it?",
+        "Explain the vulnerabilities and structural system kernel protections regarding speculative execution side-channel mitigation patterns like KPTI (Kernel Page-Table Isolation).",
+        "How do Real-Time Operating Systems (RTOS) combat priority inversion, and what are the functional execution differences between Priority Inheritance and Priority Ceiling protocols?",
+        "Detail the internal structural design choices and transactional recovery mechanisms of modern journaling file systems (e.g., ext4, ZFS) to maintain data consistency against unexpected power loss.",
+        "Explain how the virtual file system (VFS) abstraction layer translates high-level POSIX block commands into hardware-specific driver execution pipelines using vnodes and inodes.",
+        "What are the precise architectural synchronization trade-offs between utilizing asynchronous I/O frameworks (like Linux `io_uring`) versus traditional synchronous multi-threaded multiplexing (like `epoll`)?",
+        "Explain the design layout differences between Monolithic, Microkernel, and Hybrid kernel architectures regarding context-switching latency, fault isolation, and message-passing IPC boundaries.",
+        "How do NUMA-aware (Non-Uniform Memory Access) operating system kernels optimize process thread scheduling and memory allocation topology to maximize CPU L3 cache locality?",
+        "Detail the operational differences, page tracking structures, and hardware traps involved when an operating system orchestrates live migration of a hypervisor guest virtual machine.",
+        "How does an operating system kernel manage dirty page writebacks to block devices using page-cache allocation limits without triggering asynchronous user-space thread stalls?",
+        "Explain the memory fence (memory barrier) primitives required at the hardware architecture level to guarantee sequential consistency in weakly ordered multi-core CPU execution loops.",
+        "How do containerization engines utilize kernel namespaces (PID, NET, MOUNT) and cgroups to construct isolated secure user-space execution environments without hypervisor layers?",
+        "Explain the low-level architectural pipeline differences and structural memory constraints when an OS executes Direct Memory Access (DMA) transfers versus Programmed I/O (PIO) cycles.",
+        "Detail how the kernel handles out-of-memory (OOM) tracking scoring heuristics, and explain what specific structural metadata criteria determine which process vector is selected for immediate termination."
+      ]
+    }
+  ]
+}

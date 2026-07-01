@@ -1,0 +1,83 @@
+{
+  "skill": "JavaScript",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is JavaScript and what are its primary use cases?",
+        "What is the difference between `var`, `let`, and `const`?",
+        "What are the primitive data types available in JavaScript?",
+        "Explain the difference between `==` and `===` operators.",
+        "What is the difference between `null` and `undefined`?",
+        "What are arrow functions and how do they differ syntactically from regular functions?",
+        "What is the purpose of the `typeof` operator?",
+        "How do you create an object and an array in JavaScript?",
+        "What is the function of `console.log()`?",
+        "Explain the concept of loops in JavaScript (e.g., `for`, `while`).",
+        "What is the DOM (Document Object Model) in JavaScript?",
+        "How do you select an HTML element by its ID or Class using JavaScript?",
+        "What is an event listener and how do you attach one to a button?",
+        "What does the `template literals` feature allow you to do?",
+        "What is the purpose of the `break` and `continue` statements?",
+        "How do you convert a string to a number in JavaScript?",
+        "What is an anonymous function?",
+        "What is the use of the `window` object in client-side JavaScript?",
+        "How do you add or remove elements from the end of an array?",
+        "What is the default return value of a function that has no explicit return statement?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "question": [
+        "Explain the concept of Closures in JavaScript and provide a practical use case.",
+        "What is Prototypal Inheritance and how does it differ from Classical Inheritance?",
+        "Explain the difference between `call()`, `apply()`, and `bind()` methods.",
+        "What is Hoisting in JavaScript? How does it affect variables and functions?",
+        "What is a Promise? Explain its states (`pending`, `fulfilled`, `rejected`).",
+        "Explain the execution behavior of `async/await` and how it handles asynchronous code flows under the hood.",
+        "What is the difference between `map()`, `filter()`, and `reduce()` array methods?",
+        "Explain the concept of Event Bubbling and Event Capturing (Trickling).",
+        "What is the purpose of `event.preventDefault()` and `event.stopPropagation()`?",
+        "What is the 'this' keyword in JavaScript, and how does its value change depending on execution context?",
+        "Explain the difference between deep copy and shallow copy in JavaScript objects.",
+        "What is the Temporal Dead Zone (TDZ) in JavaScript?",
+        "What are Higher-Order Functions? Give an example.",
+        "What is the difference between Synchronous and Asynchronous JavaScript execution?",
+        "Explain the purpose and functionality of the `localStorage`, `sessionStorage`, and `cookies` storage systems.",
+        "What is object destructuring and array destructuring? Provide examples.",
+        "What is the purpose of the Rest parameter (`...args`) and Spread operator (`...spread`)?",
+        "What is the difference between a module (`import`/`export`) and script file inclusion?",
+        "Explain the concept of 'Strict Mode' (`\"use strict\";`) and its advantages.",
+        "What is the difference between an Object and a Map data structure in modern JavaScript?"
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "question": [
+        "Detail the inner mechanics of the JavaScript Event Loop, covering the Call Stack, Web APIs, Microtask Queue, and Macrotask Queue.",
+        "Explain how the V8 Engine optimizes JavaScript execution using Hidden Classes (Shapes) and Inline Caches (IC).",
+        "What is garbage collection in JavaScript? Explain the Mark-and-Sweep algorithm and how memory leaks occur via detached DOM trees.",
+        "Explain how the `Proxy` and `Reflect` APIs function, and how they power reactivity tracking in modern frontend frameworks.",
+        "What are Generators (`function*`) and Iterators? Explain the mathematical or state execution pattern of the `yield` keyword.",
+        "Detail the exact computational and performance compilation differences between execution loops running inside a Web Worker vs the Main Thread.",
+        "Explain the structural mechanics of JavaScript Streams (ReadableStream, WritableStream) and how to handle backpressure.",
+        "What is a WeakMap and a WeakSet? How do their garbage collection behaviors structurally differ from standard Map and Set?",
+        "Explain the concept of Function Currying and partial application, and write a generic curry implementation.",
+        "How do you implement a robust, high-performance custom Debounce and Throttle mechanism from scratch?",
+        "Explain the compilation and runtime differences between CommonJS (`require`) and ECMAScript Modules (`import`) regarding static tree shaking.",
+        "What is the prototype chain lookup performance cost, and how does `Object.create(null)` bypass standard prototype overhead?",
+        "Explain the vulnerability mechanics of Prototype Pollution and how to explicitly safeguard objects against it.",
+        "How does the browser handle scheduling priorities via `requestAnimationFrame` vs `requestIdleCallback` vs microtasks?",
+        "Detail the low-level serialization/deserialization limitations of the structured clone algorithm vs `JSON.parse(JSON.stringify())`.",
+        "Explain how modern JavaScript engines execute WebAssembly (WASM) modules and how the memory boundary layer is managed.",
+        "What are Tagged Template Literals, and how can they be structurally utilized to sanitize HTML injections or parse CSS-in-JS?",
+        "Explain how the tracking of asynchronous stack traces is maintained across multiple macro/microtask context switches.",
+        "What is the precise operational structural layout of a Cross-Origin SharedArrayBuffer and how do `Atomics` operations guarantee thread safety?",
+        "Explain how custom scheduling engines (like React's fiber scheduler) implement cooperative multitasking within single-threaded JavaScript constraints."
+      ]
+    }
+  ]
+}

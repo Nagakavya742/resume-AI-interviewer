@@ -1,0 +1,83 @@
+{
+  "skill": "Object-Oriented Programming (OOP)",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is Object-Oriented Programming (OOP) and how does it differ from Procedural Programming?",
+        "What are the four core pillars of Object-Oriented Programming?",
+        "What is the difference between a Class and an Object?",
+        "What is an instance variable, and how does it differ from a local variable?",
+        "What is a constructor, and what is its primary purpose?",
+        "Explain the concept of Inheritance with a real-world analogy.",
+        "What is the difference between a superclass (parent class) and a subclass (child class)?",
+        "What is Polymorphism? Give a simple conceptual example.",
+        "What does 'Encapsulation' mean, and how does it protect data integrity?",
+        "What is Data Abstraction, and how does it hide internal complexity from a user?",
+        "What is the purpose of access modifiers (e.g., public, private, protected)?",
+        "What is method overloading, and when would you use it?",
+        "What is method overriding, and how does it relate to inheritance?",
+        "What is the 'this' keyword used for inside a class definition?",
+        "What is a default constructor versus a parameterized constructor?",
+        "Can a subclass inherit constructors from its superclass directly?",
+        "What is the difference between a state (attribute) and a behavior (method) of an object?",
+        "What is the purpose of getter and setter methods?",
+        "What happens when an object is instantiated in memory?",
+        "What is an abstract method, and can it have a code body implementation?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "questions": [
+        "What is the structural and conceptual difference between an Abstract Class and an Interface?",
+        "Explain the difference between Compile-time (Static) Polymorphism and Runtime (Dynamic) Polymorphism.",
+        "What is the difference between 'Composition' and 'Inheritance'? Why is it often said to 'favor composition over inheritance'?",
+        "What is Multiple Inheritance, and why do some programming languages (like Java) explicitly disallow it for classes?",
+        "Explain the 'Diamond Problem' in inheritance and how different languages resolve it.",
+        "What is the difference between Association, Aggregation, and Composition? Provide examples for each.",
+        "How does Encapsulation decouple the internal implementation details of a component from its external interface?",
+        "What are virtual methods, and how do languages implement them to support dynamic binding?",
+        "What is an abstract factory pattern conceptually, and how does it leverage object-oriented abstractions?",
+        "Explain the concept of 'Cohesion' and 'Coupling'. Why do we aim for high cohesion and low coupling?",
+        "What is a copy constructor, and how does it differ from a standard constructor assignment?",
+        "What is the purpose of a destructor or a finalizer method in object lifecycle management?",
+        "Explain the Liskov Substitution Principle (LSP) and how violating it breaks subclass predictability.",
+        "What is the Single Responsibility Principle (SRP) and how does it improve object-oriented architectures?",
+        "What is the Open/Closed Principle (OCP), and how can polymorphism be used to extend code without modifying it?",
+        "What is the difference between deep copying and shallow copying an object's internal reference pointers?",
+        "What are static methods and variables, and how do they break traditional object-oriented instance modeling?",
+        "How does explicit interface segregation prevent classes from depending on methods they do not use?",
+        "What is the object lifecycle? Trace it from instantiation to garbage collection or destruction.",
+        "What is method hiding, and how does it structurally differ from method overriding when dealing with static scopes?"
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "questions": [
+        "Detail the low-level mechanics of the Virtual Method Table (vtable) and how pointer offsets resolve dynamic dispatch at runtime.",
+        "Explain how Object-Oriented languages manage the diamond problem down to memory layout overhead, comparing C++ virtual base tables with Java interface dispatch tables (itables).",
+        "How do mixins and traits bypass classical single-inheritance limitations without incurring the architectural debt of structural multiple inheritance?",
+        "Explain the concept of Covariance and Contravariance in method overriding parameters and return types across polymorphic class hierarchies.",
+        "Detail the behavioral execution sequence of constructor chaining and field initialization orders when instantiating deeply nested subclass hierarchies.",
+        "How does the Dependency Inversion Principle (DIP) invert classical control flow loops, and how do framework containers inject dependencies via reflection?",
+        "Explain the memory allocation and alignment fragmentation consequences of creating high-frequency short-lived objects on the Heap versus stack allocation optimizations.",
+        "What is object slicing in languages like C++, and why does passing an object by value completely strip its polymorphic capabilities?",
+        "Explain how the Prototype Pattern manages structural state delegation mechanics under the hood without leveraging concrete classblueprints.",
+        "How do you design an object-oriented domain layer that manages cross-cutting concerns (like logging or transactions) without violating encapsulation boundaries?",
+        "Explain the structural state synchronization patterns required when passing multi-threaded message streams between encapsulated actor-model objects.",
+        "How do behavioral design patterns like Visitor or Strategy leverage double dispatch loops to decouple algorithms from object structural schemas?",
+        "Detail the performance trade-offs (cache locality, CPU pipelining, branch prediction) of Object-Oriented structures versus Data-Oriented Design (DOD).",
+        "How does the flyweight structural pattern optimize runtime memory footprints by isolating intrinsic immutable state from extrinsic context pointers?",
+        "Explain how the Law of Demeter (Principle of Least Knowledge) boundaries structurally restrict runtime architectural dependencies across nested systems.",
+        "How does an object-oriented framework manage type erasure constraints during instantiation vectors of highly abstract generic components?",
+        "Explain the structural layout differences and object header overheads (like monitor locks and metadata pointers) of instantiated objects inside managed runtimes.",
+        "How do you refactor an active anti-pattern monolith of God Classes into isolated, decoupled domain aggregates using cohesive bounded contexts?",
+        "Explain how object pooling mechanics manage raw memory blocks to completely prevent layout thrashing and garbage collection spikes in low-latency systems.",
+        "Detail how semantic variant structures (like tagged unions or sum types) compare architecturally and computationally with open-ended class polymorphism patterns."
+      ]
+    }
+  ]
+}

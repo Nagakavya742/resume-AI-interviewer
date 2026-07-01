@@ -1,0 +1,83 @@
+{
+  "skill": "NumPy (Numerical Python)",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "questions": [
+        "What is NumPy and why is it preferred over standard Python lists for numerical data?",
+        "What does 'ndarray' stand for, and what are its key attributes (e.g., ndim, shape, dtype)?",
+        "How do you create a 1D and a 2D NumPy array from regular Python lists?",
+        "What is the difference between `np.array()` and `np.asarray()`?",
+        "How do you initialize a NumPy array filled completely with zeros or ones?",
+        "What is the purpose of the `np.arange()` and `np.linspace()` functions?",
+        "How do you find the data type of elements stored inside a NumPy array?",
+        "How do you perform basic element-wise addition, subtraction, and multiplication on two NumPy arrays?",
+        "What does the `.shape` attribute return, and how can you use it to find the number of rows and columns?",
+        "How do you access a specific element, row, or column in a 2D NumPy array using indexing?",
+        "What is vectorization in NumPy, and how does it eliminate explicit for-loops?",
+        "How do you find the minimum, maximum, and sum of all elements in a NumPy array?",
+        "What is the difference between `np.zeros()` and `np.empty()`?",
+        "How do you reshape a 1D array of 12 elements into a 3x4 2D array?",
+        "What does the parameter `axis=0` and `axis=1` signify during aggregation operations like `sum()` or `mean()`?",
+        "How do you generate an array of random floats between 0 and 1 using NumPy?",
+        "What is the purpose of the `np.copy()` function, and why is it different from a simple assignment (`arr2 = arr1`)?",
+        "How do you flatten a multi-dimensional array into a single 1D array?",
+        "How do you filter elements in a NumPy array based on a conditional statement (e.g., elements greater than 5)?",
+        "What is the identity matrix, and how do you generate one in NumPy?"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Medium",
+      "question": [
+        "Explain the core rules of NumPy Broadcasting and how it handles operations on arrays of different shapes.",
+        "What is the difference between `array.resize()` and `array.reshape()` in terms of memory and modification?",
+        "Explain the difference between a copy and a view of an array in NumPy slicing operations.",
+        "How do you concatenate two or more arrays along an existing axis using `np.concatenate()`, `np.vstack()`, and `np.hstack()`?",
+        "What is Fancy Indexing in NumPy, and how does it differ from standard slicing?",
+        "How does `np.where()` work, and how can you use it to conditionally replace values in an array?",
+        "What is the difference between `np.flatten()` and `np.ravel()` regarding memory usage?",
+        "How do you find the indices of the minimum and maximum elements in an array using `np.argmin()` and `np.argmax()`?",
+        "Explain how matrix multiplication is performed in NumPy using `np.dot()`, `np.matmul()`, and the `@` operator.",
+        "How do you find the unique elements and their corresponding counts from a NumPy array?",
+        "What are structured arrays in NumPy, and how do they allow you to manage heterogeneous data fields?",
+        "How do you sort a NumPy array, and what is the difference between `np.sort()` and `np.argsort()`?",
+        "Explain the concept of masking or boolean indexing with an operational example.",
+        "How do you compute statistical measures like median, variance, and standard deviation over specific axes of an array?",
+        "What is the purpose of `np.tile()` and `np.repeat()`? Differentiate their array replication patterns.",
+        "How do you compute the element-wise cumulative sum (`cumsum`) and cumulative product (`cumprod`) of an array?",
+        "What are NaN (Not a Number) values, and how do you check for them or compute aggregations ignoring them (e.g., `np.isnan()`, `np.nansum()`)?",
+        "How do you perform a matrix transposition, and what is the difference between `.T` and `np.transpose()`?",
+        "How do you compute the intersection, union, and set difference between two 1D NumPy arrays?",
+        "Explain the utility of `np.clip()` and how it bounds array values within a specified minimum and maximum range."
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Hard",
+      "question": [
+        "Detail the low-level memory layout of a NumPy ndarray, explaining the interplay between the data pointer, shape, data type, and strides.",
+        "What is the difference between C-contiguous and Fortran-contiguous memory layouts, and how do strides alter execution performance during cache loading?",
+        "Explain the internal mechanics of memory-mapped files via `np.memmap()` and how it processes datasets too large to fit into RAM.",
+        "How do you implement a custom vectorised universal function (ufunc) in NumPy using `np.frompyfunc()` or dynamic C/Cython extensions?",
+        "Explain why modifying an array slice can unexpectedly mutate the parent array, and how NumPy flags (`.flags.owndata`, `.flags.writeable`) track block ownership.",
+        "Detail how the advanced indexing rule triggers a data copy instead of a memory view, and describe its computational impact on high-throughput calculation loops.",
+        "How does NumPy resolve broadcasting mathematically when working with an array of shape $(3, 1, 5)$ and another of shape $(1, 4, 5)$?",
+        "Explain the concept of 'stride tricks' using `np.lib.stride_tricks.as_strided()`, and discuss the severe risks of memory corruption associated with it.",
+        "How do you optimize memory and speed by utilizing in-place operations (e.g., `np.add(a, b, out=a)`) rather than traditional operators (`a = a + b`)?",
+        "Explain how NumPy handles structural operations on structured arrays with complex, nested compound data types and alignment offsets.",
+        "What is the difference between linear algebra operations executed via `np.linalg.solve()` versus explicitly calculating a matrix inverse via `np.linalg.inv()`?",
+        "Explain how the `np.einsum()` (Einstein summation convention) function optimizes multidimensional array contractions, traces, and inner products.",
+        "How do you efficiently perform neighborhood or moving-window operations on a 2D matrix without duplicating data tokens in memory?",
+        "Explain the synchronization behaviors and memory layouts when interacting NumPy ndarrays with shared memory allocations inside Python multiprocessing pools via `multiprocessing.shared_memory`.",
+        "How do you profile a NumPy script to catch layout overheads, sub-optimal memory alignments, or hidden array copy operations?",
+        "Explain how NumPy leverages low-level BLAS (Basic Linear Algebra Subprograms) and LAPACK libraries under the hood, and how thread configurations affect CPU core utilization.",
+        "How do you change the byte-order (endianness) of a NumPy array without copying the underlying raw data block?",
+        "Explain how the `np.select()` function scales complex conditional routing vectors relative to nested `np.where()` loops.",
+        "What is the precise structural layout impact on performance when mixing advanced integer indexing with boolean masks in a highly dimensional state space?",
+        "Explain how NumPy manages memory deallocation and tracks reference counters when an ndarray view outlives its base allocating object."
+      ]
+    }
+  ]
+}
